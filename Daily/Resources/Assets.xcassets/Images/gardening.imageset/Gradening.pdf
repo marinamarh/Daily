@@ -1,0 +1,1164 @@
+%PDF-1.7
+%€€€€
+1 0 obj
+  << /Length 2 0 R
+     /Subtype /XML
+     /Type /Metadata
+  >>
+stream
+<?xpacket begin="" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/">
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+    <rdf:Description rdf:about=""
+      xmlns:dc="http://purl.org/dc/elements/1.1/"
+      xmlns:xmp="http://ns.adobe.com/xap/1.0/"
+      xmlns:pdf="http://ns.adobe.com/pdf/1.3/"
+      xmlns:pdfuaid="http://www.aiim.org/pdfua/ns/id/">
+      <xmp:CreatorTool>Figma</xmp:CreatorTool>
+      <pdf:Producer>Figma</pdf:Producer>
+      <xmp:CreateDate>2026-12-14T17:51:23Z</xmp:CreateDate>
+      <xmp:ModifyDate>2026-12-14T17:51:23Z</xmp:ModifyDate>
+      <xmp:MetadataDate>2026-12-14T17:51:23Z</xmp:MetadataDate>
+      <dc:title>
+        <rdf:Alt>
+          <rdf:li xml:lang="x-default">Gradening</rdf:li>
+        </rdf:Alt>
+      </dc:title>
+      <dc:language>
+        <rdf:Bag>
+          <rdf:li>en</rdf:li>
+        </rdf:Bag>
+      </dc:language>
+      <pdfuaid:part>1</pdfuaid:part>
+    </rdf:Description>
+  </rdf:RDF>
+</x:xmpmeta>
+<?xpacket end="w"?>
+endstream
+endobj
+
+2 0 obj
+  1005
+endobj
+
+3 0 obj
+  << /Nums [ 0
+             []
+           ]
+     /Type /ParentTree
+  >>
+endobj
+
+4 0 obj
+  << /Length 5 0 R
+     /Range [ 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  1.000000 exch dup 0.000000 gt { exch pop dup 0.000000 sub -0.500000 mul 1.000000 add exch } if dup 1.000000 gt { exch pop 0.500000 exch } if pop }
+endstream
+endobj
+
+5 0 obj
+  149
+endobj
+
+6 0 obj
+  << /BBox [ 0.000000 0.000000 1080.000000 1080.000000 ]
+     /Resources << /Pattern << /P1 << /Matrix [ 0.000000 -144.875717 144.875717 0.000000 303.845947 483.802002 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace /DeviceGray
+                                                  /Function 4 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >> >> >>
+     /Subtype /Form
+     /Length 7 0 R
+     /Group << /Type /Group
+               /S /Transparency
+               /CS /DeviceGray
+            >>
+     /Type /XObject
+  >>
+stream
+/DeviceGray CS
+/DeviceGray cs
+1.000000 0.000000 -0.000000 1.000000 448.721680 439.450684 cm
+216.871292 -64.044769 m
+213.852097 -60.072365 214.483673 -49.572685 218.753922 -38.382912 c
+222.062897 -29.712074 226.725174 -22.805855 230.935547 -19.693428 c
+224.686386 -22.147903 215.441757 -27.117889 206.312988 -35.766197 c
+202.992050 -50.295280 l
+204.169556 -53.042786 208.538651 -59.427200 216.871292 -64.044769 c
+h
+/Pattern cs
+/P1 scn
+f
+n
+
+endstream
+endobj
+
+7 0 obj
+  438
+endobj
+
+8 0 obj
+  << /Length 9 0 R
+     /Range [ 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  1.000000 exch dup 0.557692 gt { exch pop dup 0.557692 sub -1.130435 mul 1.000000 add exch } if dup 1.000000 gt { exch pop 0.500000 exch } if pop }
+endstream
+endobj
+
+9 0 obj
+  149
+endobj
+
+10 0 obj
+  << /BBox [ 0.000000 0.000000 1080.000000 1080.000000 ]
+     /Resources << /Pattern << /P1 << /Matrix [ 0.000000 -144.875717 144.875717 0.000000 303.845947 483.802002 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace /DeviceGray
+                                                  /Function 8 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >> >> >>
+     /Subtype /Form
+     /Length 11 0 R
+     /Group << /Type /Group
+               /S /Transparency
+               /CS /DeviceGray
+            >>
+     /Type /XObject
+  >>
+stream
+/DeviceGray CS
+/DeviceGray cs
+1.000000 0.000000 -0.000000 1.000000 448.721680 338.926270 cm
+58.531448 144.875732 m
+0.000000 62.267517 l
+18.597227 17.767006 78.041931 2.213974 105.439636 0.000015 c
+142.800140 97.137314 l
+90.329391 107.432205 64.758202 133.252472 58.531448 144.875732 c
+h
+/Pattern cs
+/P1 scn
+f*
+n
+
+endstream
+endobj
+
+11 0 obj
+  312
+endobj
+
+12 0 obj
+  << /Length 13 0 R
+     /Range [ 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  1.000000 exch dup 0.697115 gt { exch pop dup 0.697115 sub -1.650794 mul 1.000000 add exch } if dup 1.000000 gt { exch pop 0.500000 exch } if pop }
+endstream
+endobj
+
+13 0 obj
+  149
+endobj
+
+14 0 obj
+  << /BBox [ 0.000000 0.000000 1080.000000 1080.000000 ]
+     /Resources << /Pattern << /P1 << /Matrix [ 0.000000 -144.875717 144.875717 0.000000 303.845947 483.802002 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace /DeviceGray
+                                                  /Function 12 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >> >> >>
+     /Subtype /Form
+     /Length 15 0 R
+     /Group << /Type /Group
+               /S /Transparency
+               /CS /DeviceGray
+            >>
+     /Type /XObject
+  >>
+stream
+/DeviceGray CS
+/DeviceGray cs
+1.000000 0.000000 -0.000000 1.000000 448.721680 426.551025 cm
+126.424522 -33.064041 m
+108.710220 -79.121216 l
+130.434662 -64.038651 179.413422 -34.738876 202.992050 -37.395622 c
+206.312988 -22.866539 l
+173.767838 -21.870262 139.431519 -29.189621 126.424522 -33.064041 c
+h
+/Pattern cs
+/P1 scn
+f
+n
+
+endstream
+endobj
+
+15 0 obj
+  326
+endobj
+
+16 0 obj
+  << /Length 17 0 R
+     /Range [ 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  1.000000 exch dup 0.000000 gt { exch pop dup 0.000000 sub -0.800000 mul 1.000000 add exch } if dup 1.000000 gt { exch pop 0.200000 exch } if pop }
+endstream
+endobj
+
+17 0 obj
+  149
+endobj
+
+18 0 obj
+  << /BBox [ 0.000000 0.000000 1080.000000 1080.000000 ]
+     /Resources << /Pattern << /P1 << /Matrix [ 0.000000 -303.999969 -303.999969 -0.000000 819.000000 1016.000000 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace /DeviceGray
+                                                  /Function 16 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >> >> >>
+     /Subtype /Form
+     /Length 19 0 R
+     /Group << /Type /Group
+               /S /Transparency
+               /CS /DeviceGray
+            >>
+     /Type /XObject
+  >>
+stream
+/DeviceGray CS
+/DeviceGray cs
+-1.000000 -0.000000 -0.000000 1.000000 515.000000 630.460693 cm
+77.026070 92.691315 m
+608.619507 81.539307 l
+686.726624 130.127533 625.638428 205.005310 599.854492 196.243027 c
+557.109497 181.716751 558.691162 177.634018 530.516235 205.005310 c
+524.140320 267.934509 465.959930 274.307068 427.704315 267.934509 c
+397.099854 262.836426 383.072815 282.805298 379.884857 293.426941 c
+303.373627 467.078552 131.223434 360.336853 143.176346 257.581726 c
+-28.971830 302.189240 -39.329151 105.435364 77.026070 92.691315 c
+h
+/Pattern cs
+/P1 scn
+f
+n
+
+endstream
+endobj
+
+19 0 obj
+  571
+endobj
+
+20 0 obj
+  << /Length 21 0 R
+     /Range [ 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  1.000000 exch dup 0.000000 gt { exch pop dup 0.000000 sub -1.000000 mul 1.000000 add exch } if dup 1.000000 gt { exch pop 0.000000 exch } if pop }
+endstream
+endobj
+
+21 0 obj
+  149
+endobj
+
+22 0 obj
+  << /BBox [ 0.000000 0.000000 1080.000000 1080.000000 ]
+     /Resources << /Pattern << /P1 << /Matrix [ 0.000002 -214.500015 214.500015 0.000002 -126.500015 269.000000 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace /DeviceGray
+                                                  /Function 20 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >> >> >>
+     /Subtype /Form
+     /Length 23 0 R
+     /Group << /Type /Group
+               /S /Transparency
+               /CS /DeviceGray
+            >>
+     /Type /XObject
+  >>
+stream
+/DeviceGray CS
+/DeviceGray cs
+1.000000 0.000000 -0.000000 1.000000 88.000000 38.434326 cm
+57.423779 123.912064 m
+201.423782 119.912064 220.923782 118.912064 220.923782 64.412064 c
+220.923782 10.912048 l
+220.923782 -42.587952 l
+220.923782 -56.088135 l
+242.421875 -56.088135 l
+242.421875 4.161957 l
+242.421875 64.412064 l
+242.421875 119.411865 256.921875 123.912064 304.421875 128.411865 c
+332.366333 129.311249 367.471558 132.518341 394.500000 139.144043 c
+288.044678 166.739349 l
+258.192474 174.477631 226.797577 173.949829 197.222366 165.212463 c
+57.423779 123.912064 l
+h
+/Pattern cs
+/P1 scn
+f*
+n
+
+endstream
+endobj
+
+23 0 obj
+  598
+endobj
+
+24 0 obj
+  << /Length 25 0 R
+     /Range [ 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  1.000000 exch dup 0.000000 gt { exch pop dup 0.000000 sub -1.000000 mul 1.000000 add exch } if dup 1.000000 gt { exch pop 0.000000 exch } if pop }
+endstream
+endobj
+
+25 0 obj
+  149
+endobj
+
+26 0 obj
+  << /BBox [ 0.000000 0.000000 1080.000000 1080.000000 ]
+     /Resources << /Pattern << /P1 << /Matrix [ 0.000000 -286.653809 286.653809 0.000000 -198.653809 269.000000 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace /DeviceGray
+                                                  /Function 24 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >> >> >>
+     /Subtype /Form
+     /Length 27 0 R
+     /Group << /Type /Group
+               /S /Transparency
+               /CS /DeviceGray
+            >>
+     /Type /XObject
+  >>
+stream
+/DeviceGray CS
+/DeviceGray cs
+1.000000 0.000000 -0.000000 1.000000 88.000000 -41.300293 cm
+220.923782 144.146683 m
+220.923782 37.146667 l
+220.923782 23.646484 l
+242.421875 23.646484 l
+242.421875 144.146683 l
+242.421875 199.146484 256.921875 203.646683 304.421875 208.146484 c
+376.921875 210.479889 497.621887 228.346680 400.421875 281.146667 c
+303.221863 333.946686 131.256485 303.146667 57.423779 281.146667 c
+-46.576221 235.146683 14.090446 210.313354 57.423779 203.646683 c
+201.423782 199.646683 220.923782 198.646683 220.923782 144.146683 c
+h
+/Pattern cs
+/P1 scn
+f
+n
+
+endstream
+endobj
+
+27 0 obj
+  571
+endobj
+
+28 0 obj
+  << /Length 29 0 R
+     /Range [ 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  1.000000 exch dup 0.000000 gt { exch pop dup 0.000000 sub -1.000000 mul 1.000000 add exch } if dup 1.000000 gt { exch pop 0.000000 exch } if pop }
+endstream
+endobj
+
+29 0 obj
+  149
+endobj
+
+30 0 obj
+  << /Filter /FlateDecode
+     /BBox [ 0.000000 0.000000 1080.000000 1080.000000 ]
+     /Resources << /Pattern << /P1 << /Matrix [ 0.154617 -260.631500 260.631500 0.154617 451.473969 238.762375 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace /DeviceGray
+                                                  /Function 28 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >> >> >>
+     /Subtype /Form
+     /Length 31 0 R
+     /Group << /Type /Group
+               /S /Transparency
+               /CS /DeviceGray
+            >>
+     /Type /XObject
+  >>
+stream
+x]•Íj]G„÷÷)æ4êÿ^'­!O`„B¶¶	äíó@&D«sûÌ©©®®j=ÿúú÷_/¯¿}ûüÏúå÷Çó~¾|è–÷¿%O?Ÿ~¾kµÇ'‹5Çb½|}èÄ¶Òœ^á¹óTµ¬¯ãƒ:yÒV„mo±evvïné™Z½E»‡ªé&ëåa9û¤CNåmº¬}{VpÉ1Õjª½İGR–Ïì±ããœY‘gyÙ¶ñ_VPMˆÔróc¶ÌdÏ²ÑíâZv1 j
+z,;ºZ8G|ö´¨.·­ãÚôâ±¶p¶ò­í%0Ü·˜D@•¶¦Öê²ƒ_yë¹ãp€èT}Q’O›pÀ`=n²àÀÀ²/vêÖÓ‰~:´«‘.q¼!¥÷@¥\Ö:[á{f©ø.õ(ù0aHj¹Ğ·5Êÿ©=L(fùÙ®ªàê¦`{üø5ÂC‘Àù‘ñ£ú…*BäbTh€të­nz‚Wuˆs«Ñ6ïQäT¦Ì;lî‘hÊ3<Mr{r„ÏdğUFCgØ/9 )í'ÒZÂC@ÃfU8€±Kr`Äi	ÄVİX°¯Øw`ª=	†¶ltÇöœ¦5äæò³%l®îØ_¤ëÊ"Ğ¸òõÆm*¾ˆÂŠ€ÁY'¶¢•^Âˆ¨êªíÇ0;¯­æäû'˜‰øUŒô™:gQ$™¥1Ï©èúNÇG¨{ÕoÁ2|¯…wÇ ï8ÆÂE:E£ÙiŒâZ|0$Hè€ÖmàÃ(éåHw¬¡íºc!]²+Šø£>õ;
+ª¤U
+èup‰ñ¢'a7Š7
+‡+(}B“ì*âØ´É„7Ş¼D™[!–‘Ü;R{±ÀR%_¨ÇÚˆ9r±YJÕ˜ùîÔŠ¬k=dZÀ‚]XÛà|kö!	à›‘öÜ3l½pF`Ó²óÑuú¬²ƒ½‰}aÊTYl‘tSì'húÀ¨Sßm¡ÅcÁ0£ ìKbñ¿ØWX(NiL„pİ* YãĞÂ3;^ı8~ù12VÜLàf|xÚo}8TC×Ôƒ	Ö)¶4ª`¾W‰Iß)`Vö¿ışòøóñüéó¯ßŞîÿçOº¾¿¼=şx¼=şD£G\
+endstream
+endobj
+
+31 0 obj
+  894
+endobj
+
+32 0 obj
+  << /Length 33 0 R
+     /Range [ 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  1.000000 exch dup 0.000000 gt { exch pop dup 0.000000 sub -0.800000 mul 1.000000 add exch } if dup 1.000000 gt { exch pop 0.200000 exch } if pop }
+endstream
+endobj
+
+33 0 obj
+  149
+endobj
+
+34 0 obj
+  << /BBox [ 0.000000 0.000000 1080.000000 1080.000000 ]
+     /Resources << /Pattern << /P1 << /Matrix [ -0.000000 -106.417336 106.417336 -0.000000 570.582642 627.417236 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace /DeviceGray
+                                                  /Function 32 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >> >> >>
+     /Subtype /Form
+     /Length 35 0 R
+     /Group << /Type /Group
+               /S /Transparency
+               /CS /DeviceGray
+            >>
+     /Type /XObject
+  >>
+stream
+/DeviceGray CS
+/DeviceGray cs
+1.000000 0.000000 -0.000000 1.000000 677.000000 503.011230 cm
+43.312748 17.988770 m
+335.934753 17.988770 l
+393.231750 52.505898 333.289978 97.341675 309.667603 83.182968 c
+305.533691 97.931580 280.730194 115.335068 260.651184 108.845543 c
+244.587982 103.653931 238.406784 111.008720 237.324097 115.335068 c
+234.961868 184.063919 173.838974 194.977417 146.377960 149.845673 c
+142.362167 150.789597 139.783386 148.272354 138.995972 146.895737 c
+96.003258 148.783554 83.573410 114.346588 82.584938 96.451401 c
+12.025410 150.726929 -41.124996 38.636353 43.312748 17.988770 c
+h
+/Pattern cs
+/P1 scn
+f
+n
+
+endstream
+endobj
+
+35 0 obj
+  627
+endobj
+
+36 0 obj
+  << /Alternate /DeviceRGB
+     /Filter /FlateDecode
+     /Length 2596
+     /N 3
+  >>
+stream
+xœ–wTSÙ‡Ï½7½P’Š”ĞkhRH½H‘.*1	JÀ "6DTpDQ‘¦2(à€£C‘±"Š…Q±ëDÔqp–Id­ß¼yïÍ›ß÷~kŸ½Ïİgï}Öº üƒÂLX	€¡XáçÅˆ‹g`ğ l àp³³BøF™|ØŒl™ø½º ùû*Ó?ŒÁ ÿŸ”¹Y"1 P˜ŒçòøÙ\É8=Wœ%·OÉ˜¶4MÎ0JÎ"Y‚2V“sò,[|ö™e9ó2„<ËsÎâeğäÜ'ã9¾Œ‘`çø¹2¾&cƒtI†@Æoä±|N6 (’Ü.æsSdl-c’(2‚-ãy àHÉ_ğÒ/XÌÏËÅÎÌZ.$§ˆ&\S†“‹áÏÏMç‹ÅÌ07#â1Ø™Yár fÏüYym²";Ø8980m-m¾(Ô]ü›’÷v–^„îDøÃöW~™ °¦eµÙú‡mi ]ëP»ı‡Í`/ Š²¾u}qº|^RÄâ,g+«ÜÜ\KŸk)/èïúŸC_|ÏR¾İïåaxó“8’t1C^7nfz¦DÄÈÎâpùæŸ‡øşuü$¾ˆ/”EDË¦L L–µ[Èˆ™B†@øŸšøÃş¤Ù¹–‰ÚøĞ–X¥!@~ (* 	{d+Ğï}ÆGùÍ‹Ñ™˜ûÏ‚ş}W¸LşÈ$cGD2¸QÎìšüZ4  E@ê@èÀ¶À¸ àA(ˆq`1à‚D €µ ”‚­`'¨u 4ƒ6ptcà48.Ë`ÜR0€)ğ
+Ì@„…ÈR‡t CÈ²…XäCP”%CBH@ë R¨ª†ê¡fè[è(tº C· Qhúz#0	¦ÁZ°l³`O8„ÁÉğ28.‚·À•p|î„OÃ—àX
+?§€:¢‹0ÂFB‘x$	!«¤i@Ú¤¹ŠH‘§È[EE1PL”Ê…â¢–¡V¡6£ªQP¨>ÔUÔ(j
+õMFk¢ÍÑÎè t,:‹.FW ›Ğè³èô8úƒ¡cŒ1L&³³³Ó9…ÆŒa¦±X¬:ÖëŠÅr°bl1¶
+{{{;}ƒ#âtp¶8_\<Nˆ+ÄUàZp'pWp¸¼ŞïŒÅóğËñeøF|~?Ÿ!(Œ	®„HB*a-¡’ĞF8K¸KxA$õˆNÄp¢€¸†XI<D<O%¾%QHf$6)$!m!í'"İ"½ “ÉFdr<YLŞBn&Ÿ!ß'¿Q *X*(ğV+Ô(t*\Qx¦ˆW4TôT\¬˜¯X¡xDqHñ©^ÉH‰­ÄQZ¥T£tTé†Ò´2UÙF9T9Cy³r‹òåG,ÅˆâCáQŠ(û(g(cT„ªOeS¹ÔuÔFêYê8C3¦ĞRi¥´ohƒ´)ŠŠJ´JJÊq)¡Ñèéô2úaúuú;U-UOU¾ê&Õ6Õ+ª¯Õæ¨y¨ñÕJÔÚÕFÔŞ©3Ô}ÔÓÔ·©w©ßÓ@i˜i„käjìÑ8«ñtmËîœ’9‡çÜÖ„5Í4#4WhîÓĞœÖÒÖòÓÊÒªÒ:£õT›®í¡ª½Cû„ö¤UÇMG ³Cç¤Îc†
+Ã“‘Î¨dô1¦t5uıu%ºõºƒº3zÆzQz…zíz÷ô	ú,ı$ıú½úS:!­·ñ†,ÃÃ]†ı†¯ŒbŒ6u=2V30Î7n5¾kB6q7YfÒ`rÍcÊ2M3İmzÙ6³7K1«12‡ÍÌæ»Í‡-ĞNB‹‹LÓ“™ÃleZÒ-ƒ--»,ŸYXÅ[m³ê·úhmonİh}Ç†bhShÓcó«­™-×¶ÆöÚ\ò\ß¹«çvÏ}ngnÇ·ÛcwÓjb¿Á¾×şƒƒ£ƒÈ¡ÍaÒÑÀ1Ñ±Öñ‹Æ
+cmfwB;y9­v:æôÖÙÁYì|Øù¦KšK‹Ë£yÆóøóç¹ê¹r\ë]¥n·D·½nRw]w{ƒû}G“Ç„§©gªçAÏg^Ö^"¯¯×lgöJö)oÄÛÏ»Ä{Ğ‡âåSísßWÏ7Ù·ÕwÊÏŞo…ß)´ÿ6ÿZÜ€æ€©@ÇÀ•}A¤ AÕA‚Í‚EÁ=!pH`Èö»óççw…‚Ğ€Ğí¡÷ÂŒÃ–…}	¯	aQÑ¿€º`É‚–¯"½"Ë"ïD™DI¢z££¢›£_ÇxÇ”ÇHc­bWÆ^ŠÓˆÄuÇcã£ã›â§ú,Ü¹p<Á>¡8áú"ãEy‹.,ÖXœ¾øøÅ%œ%GÑ‰1‰-‰ï9¡œÎôÒ€¥µK§¸lî.îoo’ïÊ/çO$¹&•'=JvMŞ<™âR‘òTÀT§ú§Ö¥¾NMÛŸö)=&½=—‘˜qTH¦	û2µ3ó2‡³Ì³Š³¤Ëœ—í\6%
+5eCÙ‹²»Å4ÙÏÔ€ÄD²^2šã–S“ó&7:÷Hr0o`¹ÙòMË'ò}ó¿^ZÁ]Ñ[ [°¶`t¥çÊúUĞª¥«zWë¯.Z=¾ÆoÍµ„µik(´.,/|¹.f]O‘VÑš¢±õ~ë[‹ŠEÅ76¸l¨ÛˆÚ(Ø8¸iî¦ªMKx%K­K+Jßoæn¾ø•ÍW•_}Ú’´e°Ì¡lÏVÌVáÖëÛÜ·(W.Ï/Û²½scGÉ—;—ì¼PaWQ·‹°K²KZ\Ù]ePµµê}uJõHWM{­fí¦Ú×»y»¯ìñØÓV§UWZ÷n¯`ïÍz¿úÎ£†Š}˜}9û6F7öÍúº¹I£©´éÃ~á~éˆ}ÍÍÍ-š-e­p«¤uò`ÂÁËßxÓİÆl«o§·—‡$‡›øíõÃA‡{°´}gø]mµ£¤ê\Ş9Õ•Ò%íë>x´·Ç¥§ã{Ëï÷Ó=Vs\åxÙ	Â‰¢ŸNæŸœ>•uêééäÓc½Kzïœ‰=s­/¼oğlĞÙóç|Ïé÷ì?yŞõü±Î^d]ìºäp©sÀ~ ãû:;‡‡º/;]î7|âŠû•ÓW½¯»píÒÈü‘áëQ×oŞH¸!½É»ùèVú­ç·snÏÜYs}·äÒ½Šûš÷~4ı±]ê =>ê=:ğ`Áƒ;cÜ±'?eÿô~¼è!ùaÅ„ÎDó#ÛGÇ&}'/?^øxüIÖ“™§Å?+ÿ\ûÌäÙw¿xü20;5ş\ôüÓ¯›_¨¿ØÿÒîeïtØôıW¯f^—¼Qsà-ëmÿ»˜w3¹ï±ï+?˜~èùôñî§ŒOŸ~÷„óû
+endstream
+endobj
+
+37 0 obj
+  2596
+endobj
+
+38 0 obj
+  [ /ICCBased 36 0 R ]
+endobj
+
+39 0 obj
+  << /Length 40 0 R
+     /Range [ 0.000000 1.000000 0.000000 1.000000 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  1.000000 exch 1.000000 exch 1.000000 exch dup 0.557692 gt { exch pop exch pop exch pop dup 0.557692 sub 0.000000 mul 1.000000 add exch dup 0.557692 sub 0.000000 mul 1.000000 add exch dup 0.557692 sub 0.000000 mul 1.000000 add exch } if dup 1.000000 gt { exch pop exch pop exch pop 1.000000 exch 1.000000 exch 1.000000 exch } if pop }
+endstream
+endobj
+
+40 0 obj
+  336
+endobj
+
+41 0 obj
+  << /Length 42 0 R
+     /Range [ 0.000000 1.000000 0.000000 1.000000 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  1.000000 exch 1.000000 exch 1.000000 exch dup 0.000000 gt { exch pop exch pop exch pop dup 0.000000 sub 0.000000 mul 1.000000 add exch dup 0.000000 sub 0.000000 mul 1.000000 add exch dup 0.000000 sub 0.000000 mul 1.000000 add exch } if dup 1.000000 gt { exch pop exch pop exch pop 1.000000 exch 1.000000 exch 1.000000 exch } if pop }
+endstream
+endobj
+
+42 0 obj
+  336
+endobj
+
+43 0 obj
+  << /Length 44 0 R
+     /Range [ 0.000000 1.000000 0.000000 1.000000 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  0.007843 exch 0.427451 exch 0.341176 exch dup 0.000000 gt { exch pop exch pop exch pop dup 0.000000 sub 0.000000 mul 0.007843 add exch dup 0.000000 sub 0.000000 mul 0.427451 add exch dup 0.000000 sub 0.000000 mul 0.341176 add exch } if dup 1.000000 gt { exch pop exch pop exch pop 0.007843 exch 0.427451 exch 0.341176 exch } if pop }
+endstream
+endobj
+
+44 0 obj
+  336
+endobj
+
+45 0 obj
+  << /Length 46 0 R
+     /Range [ 0.000000 1.000000 0.000000 1.000000 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  1.000000 exch 1.000000 exch 1.000000 exch dup 0.000000 gt { exch pop exch pop exch pop dup 0.000000 sub 0.000000 mul 1.000000 add exch dup 0.000000 sub 0.000000 mul 1.000000 add exch dup 0.000000 sub 0.000000 mul 1.000000 add exch } if dup 1.000000 gt { exch pop exch pop exch pop 1.000000 exch 1.000000 exch 1.000000 exch } if pop }
+endstream
+endobj
+
+46 0 obj
+  336
+endobj
+
+47 0 obj
+  << /Length 48 0 R
+     /Range [ 0.000000 1.000000 0.000000 1.000000 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  0.007843 exch 0.364706 exch 0.305882 exch dup 0.000000 gt { exch pop exch pop exch pop dup 0.000000 sub 0.023529 mul 0.007843 add exch dup 0.000000 sub 0.235294 mul 0.364706 add exch dup 0.000000 sub 0.101961 mul 0.305882 add exch } if dup 1.000000 gt { exch pop exch pop exch pop 0.031373 exch 0.600000 exch 0.407843 exch } if pop }
+endstream
+endobj
+
+48 0 obj
+  336
+endobj
+
+49 0 obj
+  << /Length 50 0 R
+     /Range [ 0.000000 1.000000 0.000000 1.000000 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  0.031373 exch 0.600000 exch 0.407843 exch dup 0.000000 gt { exch pop exch pop exch pop dup 0.000000 sub -0.020915 mul 0.031373 add exch dup 0.000000 sub -0.400000 mul 0.600000 add exch dup 0.000000 sub -0.271895 mul 0.407843 add exch } if dup 1.000000 gt { exch pop exch pop exch pop 0.010458 exch 0.200000 exch 0.135948 exch } if pop }
+endstream
+endobj
+
+50 0 obj
+  339
+endobj
+
+51 0 obj
+  << /Length 52 0 R
+     /Range [ 0.000000 1.000000 0.000000 1.000000 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  1.000000 exch 1.000000 exch 1.000000 exch dup 0.000000 gt { exch pop exch pop exch pop dup 0.000000 sub 0.000000 mul 1.000000 add exch dup 0.000000 sub 0.000000 mul 1.000000 add exch dup 0.000000 sub 0.000000 mul 1.000000 add exch } if dup 1.000000 gt { exch pop exch pop exch pop 1.000000 exch 1.000000 exch 1.000000 exch } if pop }
+endstream
+endobj
+
+52 0 obj
+  336
+endobj
+
+53 0 obj
+  << /Length 54 0 R
+     /Range [ 0.000000 1.000000 0.000000 1.000000 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  1.000000 exch 1.000000 exch 1.000000 exch dup 0.697115 gt { exch pop exch pop exch pop dup 0.697115 sub 0.000000 mul 1.000000 add exch dup 0.697115 sub 0.000000 mul 1.000000 add exch dup 0.697115 sub 0.000000 mul 1.000000 add exch } if dup 1.000000 gt { exch pop exch pop exch pop 1.000000 exch 1.000000 exch 1.000000 exch } if pop }
+endstream
+endobj
+
+54 0 obj
+  336
+endobj
+
+55 0 obj
+  << /Length 56 0 R
+     /Range [ 0.000000 1.000000 0.000000 1.000000 0.000000 1.000000 ]
+     /Domain [ 0.000000 1.000000 ]
+     /FunctionType 4
+  >>
+stream
+{  0.505882 exch 0.729412 exch 0.898039 exch dup 0.000000 gt { exch pop exch pop exch pop dup 0.000000 sub 0.470588 mul 0.505882 add exch dup 0.000000 sub 0.219608 mul 0.729412 add exch dup 0.000000 sub 0.027451 mul 0.898039 add exch } if dup 1.000000 gt { exch pop exch pop exch pop 0.976471 exch 0.949020 exch 0.925490 exch } if pop }
+endstream
+endobj
+
+56 0 obj
+  336
+endobj
+
+57 0 obj
+  << /Filter /FlateDecode
+     /Type /XObject
+     /Length 58 0 R
+     /Group << /Type /Group
+               /S /Transparency
+            >>
+     /Subtype /Form
+     /Resources << /ExtGState << /E7 << /SMask << /Type /Mask
+                                                  /G 6 0 R
+                                                  /S /Luminosity
+                                               >>
+                                        /Type /ExtGState
+                                     >>
+                                 /E8 << /SMask << /Type /Mask
+                                                  /G 10 0 R
+                                                  /S /Luminosity
+                                               >>
+                                        /Type /ExtGState
+                                     >>
+                                 /E6 << /SMask << /Type /Mask
+                                                  /G 14 0 R
+                                                  /S /Luminosity
+                                               >>
+                                        /Type /ExtGState
+                                     >>
+                                 /E2 << /SMask << /Type /Mask
+                                                  /G 18 0 R
+                                                  /S /Luminosity
+                                               >>
+                                        /Type /ExtGState
+                                     >>
+                                 /E5 << /SMask << /Type /Mask
+                                                  /G 22 0 R
+                                                  /S /Luminosity
+                                               >>
+                                        /Type /ExtGState
+                                     >>
+                                 /E4 << /SMask << /Type /Mask
+                                                  /G 26 0 R
+                                                  /S /Luminosity
+                                               >>
+                                        /Type /ExtGState
+                                     >>
+                                 /E3 << /SMask << /Type /Mask
+                                                  /G 30 0 R
+                                                  /S /Luminosity
+                                               >>
+                                        /Type /ExtGState
+                                     >>
+                                 /E1 << /SMask << /Type /Mask
+                                                  /G 34 0 R
+                                                  /S /Luminosity
+                                               >>
+                                        /Type /ExtGState
+                                     >>
+                              >>
+                   /Pattern << /P9 << /Matrix [ 0.000000 -144.875717 144.875717 0.000000 303.845947 483.802002 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace 38 0 R
+                                                  /Function 39 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >>
+                               /P4 << /Matrix [ 0.154617 -260.631500 260.631500 0.154617 451.473969 238.762375 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace 38 0 R
+                                                  /Function 43 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >>
+                               /P3 << /Matrix [ 0.000000 -303.999969 -303.999969 -0.000000 819.000000 1016.000000 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace 38 0 R
+                                                  /Function 45 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >>
+                               /P8 << /Matrix [ 0.000000 -144.875717 144.875717 0.000000 303.845947 483.802002 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace 38 0 R
+                                                  /Function 41 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >>
+                               /P6 << /Matrix [ 0.000002 -214.500015 214.500015 0.000002 -126.500015 269.000000 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace 38 0 R
+                                                  /Function 47 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >>
+                               /P5 << /Matrix [ 0.000000 -286.653809 286.653809 0.000000 -198.653809 269.000000 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace 38 0 R
+                                                  /Function 49 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >>
+                               /P2 << /Matrix [ -0.000000 -106.417336 106.417336 -0.000000 570.582642 627.417236 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace 38 0 R
+                                                  /Function 51 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >>
+                               /P7 << /Matrix [ 0.000000 -144.875717 144.875717 0.000000 303.845947 483.802002 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace 38 0 R
+                                                  /Function 53 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >>
+                               /P1 << /Matrix [ 0.000000 -1080.000122 1080.000122 0.000000 -1080.000122 1080.000000 ]
+                                      /Shading << /Coords [ 0.000000 0.000000 1.000000 0.000000 ]
+                                                  /ColorSpace 38 0 R
+                                                  /Function 55 0 R
+                                                  /Domain [ 0.000000 1.000000 ]
+                                                  /ShadingType 2
+                                                  /Extend [ true true ]
+                                               >>
+                                      /PatternType 2
+                                      /Type /Pattern
+                                   >>
+                            >>
+                   /ColorSpace << /C1 38 0 R >>
+                >>
+     /BBox [ 0.000000 0.000000 1080.000000 1080.000000 ]
+  >>
+stream
+xíİK’$I’Ğ}œÂ× 
+oûĞ{à $|UM4è¹?á±˜…»G¨EUeO/3šòâ0Waa¬ş·şŞÕŸ[÷ñáıñ©ıÙãÃßßşößÿçşçÿúÿ¸ıø§ÏıíŸ?şñöøyßmÏ¿¿½şÛëçß>ıäñá·ç:/Øëw~{û¿oÿûíoÿãí?Şşö÷şöşù×v´¬ëÇÇ¹ï]ßãÅ®†ÚÕ4ŞÇ~X§íÖ¯÷}ÛÖ5›Çù¾Ó:/ğooã>Ş‡±_g+÷¹›·}»#pÛ÷u»íë}œúeoc·ß—e]ºñ¶÷~öe»ıx»ù>ã²÷yvûyënƒ-¯c×ïÓ­ïç»ww–î¾Ì}¿A»í¾Mó<–¦é>oë¾ğÑ#ŒêoÃ¸İ§nYótOlë`å‘AÃÔí+ô±²5Æé¾/ıæ_¬ï–qïw;ïÛ¸í«5v¬ëÔûâ´ÜÇuİöØ±¬±£Ÿ†û¸v{ëgØö9¯wÇq[<½İ‡ugË±nÏÏÙl9®ãj}aé8ÌÌğ°ïÙcüåÇSï}ıÄŸË¼m·»·iùx¹Os?u½ï÷Ã½æz4&Ë>ì·÷©¿÷Ã´ïËÍk—qâÕ1ÿø_Câë=®ËŸ—¸z~züpæLÿôç¶Œİ}Zºeç“¯6V„%¦îÃİÉ;t¶8Ó¥ßçn½m½˜ØGŸ~{[¶%ûX†8­³!8Ş–a¶‘m„…êºy´çywó4í¼Ê+Ã4vC¼:Ïë½ïö)ÇaíÕÍım½pïûÅÓLZF.Ün³—Ì°q~]ÙÃtçä1A´ğØ8Íİ~swÇÈÖ_Ş™œxš†õ¾vSöõò¬`âİ¾3>­er&Rr¶<íT·n’D«½lÓ6¯·A’ypŸrÂ£Wq¶z¹åÖmm`ìïƒ §Û(M$ÔæŒ{‡Ü¯6¶Ü.˜·'­ñ>ˆ¾µßXÍC’q—·w‘:{Ï5½O¢d™n<ÓÖç8'HxÄÆE”¬	Ïús{çÎy‘³S%SEI2nXz9"V‘Ä†=ÂDƒEìn³ë)·ö]7Ü[Z?jénM¸ë®€˜F©ÕÏ9?é>s®SŞf8;—qP†t¬ºM^²bƒ÷y`÷ÅâkºaÚoÃ¶İçy™äªÓ¸;¤UÈÂ`Û8 Á‰yVÆ~^w‡Ù“Q„e¦½Õ„ÀÜdéè±¯’órÇƒÎV{	E±–ÍÃ’såJÖÀ¶İĞMSmIñƒÄAñw¿&€fÇ‰ƒl,~ZæIÔ@í1¬èé4ï£ dª°¢³öŒ9¶uæ¿~·İçzzš9¢´<°(*¬î÷d'â>h¸v÷maãÄkóWt'ì0-şÛ—işˆËM¶£2”åƒ´Hp¼‰Yp?7~ JéêÅGÌ7GÅ\'…ÆºÚk¼j]R¼u°m?ç‘m™\T³î{7­àUdŒó`ÇÉøqöˆ¯©Wã
+u4v&üf«J-‘hg|Énä«	³e]t’–Ûùp¶$×8;Ö÷ëDêWÙ*h{æ(Ìİ^¾İ»iØãwá'.°ĞmFi3â>#,ºd³¸˜ğvHÊl"KQè™ÆW}ŒÀš´¿©[Û ØÙ˜°Ú§ï£ø)E‡rDÙZ” lÅÇÂÄi/{Ç\uhG¼ï¯ñı~;8«çß]°qº‰",¨l®&9Š„ø. ­Äè—l`£váé€f{Ù:u6j`#œDm™éÏ/âT)EQ¸I¢bÆ
+ñ—:ìp{eXr€ĞC×[…£·‰¼@‹œ£z¶é„ïb3BİÎÂ#ı¡ØÈÚ¬=XpQyW¸Œ™§D±6R¢gFdF,ÜW2  £w¹Ì,ËZ{bÂFä«bWNNÜYÛ‘®{Á8}–lÁÚ¶ŒhñÜ>•¿èi¿l„	÷*Úİ2M!yU@Iï$ı$PW‘ZaÑ/8Á8£I6àKi-œ‘ôÏÂW‘ê9†˜%WP1»+7u´´ ^ã?Ç>G†â’2“h‡	ß=¤P)8J‘ŞĞ©°D(yt Ò„°â¾†ß_KË£n`èúó'5%+
+T–¦¦xTø3KôE~uÒn™¿–;I*ÿŸËK2¹ï;Ñäã£¼„+y0•Ô?d²¼‡ZcE-Ğƒcİx^¦úŠD°_T7/µFÇ~œílRt:Dè‹ñB{(±âiÏîDI·)F}¹ì³5Åšª¢Œ‹’~Ã?dŸ|—ö^£Øœ‡í­€%Ñt†ô*]Ôtyš¨WIˆ’¬-­…”À’ihM(—rFÉ£{¤&”]Ş-P–^‘ ÊŠ›ã×ˆÕu„Ö¥Œînq-&t·A&ëÛİÆoøKEóVRV¢‰YõãÍáœ¬úOÌıöÂY÷ˆ«ÊBcÎ[´>Ë‚C	´ £:	+WO”¦'_…3²½ğSU‹}G$6ùà«p Ívñä«ÜÆQ‰¶ÏøJétTB¶ï|…Wî(BÕ²­¼›÷ÂW©¬[mñÉW	§º:Æœº_….¤3ÏÚO¾
+aÌ{VÏÚlE0á«ÔIÊ’3½^†|i¬.«$^#*¾ú”yıÉW¾!øqÎÚ8ùŠ‚§oXë5^ò•puÈøÉÒàä+ÖãŒÖ*|•JHsL±Ùd[ø
+5
+âËËŸ|5ôò/êdŸ|•‚ËQ&ìsd24±Cnqı’0ÛÇ…¯zB„{g¶vğÕ ¯!ƒåôŠ0^ùêoŸş²&ıÃŸêÎŠÈk}VÂU‰0g4fW9.
+jÁŸ¨ê‰kk+‘„ßNˆ8-nËX…@Î~¿,ş'{áy>Ì¶è‘w<=vÊö*‘g)ÊêãiÇ„A6ê(¸=öÀ¥X&ktê¢ y6µkxâİäæ
+‚OG(ñô;8‰ŒÍçÓzœÉÆñÌ§%ŞuØ³ÒŠ•´u…3ÚywŠE}¢×,`z]Á²çöBÆøÎ¥qÆ‰¿8š˜ºBŸı'ó¿'hË	»6L–
+“§í¡T%/¶Ó'şjeè¥AÉ+MP@ÛÂ\•g„È~-™ÁÈÏ¸xÁÄ¸'¸‡Î#şç/™©ø„>mùg;*:z}Ë—Í¿Ä%]ıñ¬˜µ´ºÂ®Ùpöªcª®½±€ğ²ıq*ˆ´Ÿùß	d”ãH	k¤ıKôàm*65t´ûTK2‘°½ºG(,¤»Nq*%¸KÁ7Š0 5«Ø¦º´¾‘VĞYûò$kø÷ßÎzÄÇ#b.b™b¬Ù¬ä&päœV‹GID©àÛê­¹W>ğ$°›
+¤•[ÇaôøhAş'Ágä‚/n*éz¨¢îù}TÛ.Z;ú©éX©ƒœ'¯Qz¤sCãfŸµDyEdgCddA×9n…2nÎ·,êÏ+ÊPŸU¥YÈlÙHE#¹C?9z%š(ÜĞ5Ò5 8Üg™Îı Gª$n¬§|¢ŞCrtŠİô@SôµÂâQp+k, ³[m;İ…nÅÉ‘&VÜ©¸ŒF*œé”eµ"zœ—‘åÌW-IÚÄ¸àTÂ²¾‡¶Ô˜¥+7JĞYôÒS?NDYg8iG*3ÁB“"âxüÏ»ñåÇ¢fMù’OşD}Fƒû±#Ò0?C_Q¬oüaÀö² O_,ûó{"û7¢¥ê…X6ñ4¨=Ñ¶´o«7©84îÊ‹{í‰w·½ä“µ³nİçØ{¢¢Ìbæ½boŞ•:¨ó'ùÂGìÑ³|"ü÷£õés$ì%¢À,‡=O”GÄé¤±yÄ)Ôëèğ„¸(µ@hSŸ®O }ôFú¨tV§„cEç|ıcä±'úE,±DÔ’—³@Mc"ºˆJÑÒXxN¨X{¤ıæQS‹^zêõœşö÷å/×ÍIviCJYàŞ™ÖæÇõ¹r®uF‘Ì¶Nó‚jÇ(;Ì_79Z
+‡îth Íõ¸O7 ÛÌí]m¢ÌKá{„û¢Zßm`¥×MÈ¢eÍqÌ¯ ”ï§ÒDàt…Ç¤WT¹ ÒÔ”ÙîÚ®ÿXqç£Ì“©Öw‰)ÛÃv×v–ë¿ä²¼N3‹Î—må2Ï±ı^?jõ¨Èkı•üîÀÍµ©gã@»qİ»¦uÖ<ËQ•YÏ<îe>!¨$"&®áÎÄ#kØ¬·tªi•PIËafl	¨nI<æV…]Ö‹D£ÊÓº¡]4EÎOf'Æ»½i@éëQĞ‡kštåˆG'ÒIó|Ä¼ºÜçvã~¯‰òó‰„wsX öÆ¯üôzDÿóVıùÓ³áKRFT8»7™soÑ~8	áË$½nÃøÖÍ@	§8NQìFnòâíu6–İNĞC—í¸6â†{4."D{8sö‡ «N	¼ó6Š61¯5\«AéuÌcekÀéÆTôàéUª¸6©qb…¢y”¤QÖ¡NÆ“Ğ¬¡s# •§S¼–)«:GÕªoÌıÉ§pI„ì×Q¿—âeD•šô)e4
+1p‹Oa«vš¡akXğäj3'Û^Cg9"ÂQ>ÂB°dn@´dafïø‚›	-¨ œ–zŠ¸7v´gûZûûö¯d?AÇ¡n˜ìêköEŒ<¾Bœ9Ë'%)Áh%2È1íâNÙÂJ=3å‡ å–¡Âr£1•Ra¦ÃAŠ›ÆBjšQ9Ç2Š´BCío>!Z9ã¼£Ğ/f;O%ÒIÒt	ÂGÒbKaÀ£ªÖ¥¥å£Ÿ’Òøğ)¾S$«ÄM¶lÎäÊ·¿~øì(QEˆŞrÕù°ÔZôË¹Œ¢[
+Õ˜0ù±û2ÉfÙ.$Œ¼D†Aµ}º×œJÎ‘ˆØ(ø
+S‚ıêåµõuç‘WJ¨Ÿ<Ó~ÈÎ_3m1|£$Mó0Ö*Zİ1$jg7Ğ²'9ì²Æ…EÅ½-™¥BŸïÙAt”òôGÆÃgB(å„7>2ŞV^rmÇ«8İª”İcûL¬_>œ?cMänÂ$\ôêdäqÜğpTûáp¡5›µ&úõD®Z9Ïrhd‡½8j¥oFt9k­‡ÀÇŠ[J”â¥ù7†Ğçô¥E«I‘$IY<z îv]“»€t[iã-*#Í§¡Äsi
+R4à*€²#TNsğÖf,BÅ:ô]–)ÍNA@Q˜H\u „”/ËÛ¼Æ¥¼Úé2Œ0!•Wıÿ˜Dß]È+ÈÌ´Rxtu¶ç½©BFt²S­Õ&„	ˆ`÷na§Éú>ÑÃ;šxä’fß¶½y2îÍ~vµ¤7`’æ¯ä+ÑînW©¾‰ªLÅıØÙñ0C»Ó Í4Q¥)qåflÊaÀ±JÈš¥â'·ÊÆì*ÄìÂÇÆ –ÏnA¼Ì3İ…TñÖL%c¯{N¾tW!²×Q¶;W…k$ÎêœMdå‚Åc¶‰A	´aÑn#ùÅÒÒĞ˜ªí¢L›êHmÖ‘zŠ]È‡oÕP	¤DÆÊJè;@nÆRğ¼Áßôfô¹é>ºA(ı$Vtä0‹ ¥*#_¨†KNZÌÒFø[H;™Äª3ú²–Cë¥™fWòÇIƒº)AÃ²Ãû®r£óƒš-9©Ïê)´"÷òáü™_ÇíŒÜ.%›ø‰ûóÌT¹Å£*CuTØT^~`JÛ
+ñ8/ïc¼;4?ZÒM¾ ?º’e,ğáÀ^ˆô\é<Ş—ïü1÷bwÈÅÇJr)êëå}~XõÀ–?Vz /ïãÛŸr­(–Id¥À°DÆÿríòò¾Ÿu­6Oc‘4PßŒÆã/×ş{\‹±ª~¨€†õštßøËµäå}?ëZíµWO¬FLÓ“üríyyßÏº–QQ-Èµšb²×Eç/×>—÷ı¬ké.â¢Fö.‚Í¤ú¨Ï_®ı@^Ş÷³®¥gú€¢Ô’D0øËµÈËû~Öµ¹âpÛLÌkÒè~…ì—Bø÷¸ÖM¯)gæ!ºTCÍõ/…ğïq-æ6H¯i–ej!Ëüríòò¾W×úâ`ÆµF‹İœW?>œ?›×êèÍŠMvÌˆL¿Sş‚k±;Ó&Æ×G3ŸÜÔ˜Ai•§ÎìÅG§ÔH\¥ÔP;È€Æf™.ùd@)¤^^—ï>0:Ø(mNû\FšfxƒÑŠ‘M¹Ağ`†æİWõeÃ7;ù0kE±£¬ùÕŞÜnæ æ'®3UÆMql$°Ñ q\`™lÒáùÀÍÓYÆ0Ç&	,;70Õ,nÜLÙÍšDG†I"7d€}õ|V2e’ ½çÌSŒ‡ˆ=šq_@lîfß<Ï\ËÃêâË4$Ó.™q»ÛÂEn^NT´0YPÁ]ß»¶*Ü\ĞÇÓÒË¬Ãø?+ç÷C®ò¬¹ºğm"£Öè™Î­Á=áBå±¤µ;;ªyš¼/ğ}†õ+†Q.Å¨ÀF:5|vÉµæT™²y½8ß9È”à Í—2.rÔpHš…šf¹äv“éeÒË¼ÀÌ½ªÖ	ŠÍİ@¦H¦»YÀèQE4Ëº“¤ªÓ·öf#ùEŠÕhÑÍÜ¤›ÀÙˆ)•EöÌÊÀæ^“”N³±— vIĞ€óì6Ñ`0S,“A¶ä%‡¢·À"÷}y™İíYÀ@Ì|+ ÌR<ÇØVìy™HJ²ı¸µ7qWàüĞ‹Øì,VÎ+‚V¨,'W_%Æşsßf’ê\¹öfœY`7zs­ø÷¦¶OäRÏ Q¦[uuÃŸ#æ/BÍËÅL¢y·ÏYÀm—\“ŞY×Ñå÷K~ÜÚ›ÓM›I§çå#^Q…ml‰¿‚GçjPj’ªb½XwÂ~\ q§‹Ïœ;ï®lc'÷çfV5O±ÿ½5iô\ĞuÚœ6 ¸’àŞX»Ï™ı¸µ7ÑB˜ ‹V?pÆf°ÅhÈøxvCáDÀŠ‘ßŞ»móÍ€Äœ­¾ÎhÀmL,ŞL’Áó”[èÀ²İ¸-Ïâ_:-çàfÚ(Zc}ş.pœU¤cümµ:RëŠ1T†¯ìÍFvù‡¸6Ë˜Û‹"n’Ä_ÁæâÎX·ïæ¤3H	èPÍt³’ ôB»¨eG`ì'tc6)zËªr@0Ä
+×D¹ı *
+Âz—³ ÃâŠÀÖåŠãÖÜØ›ä÷4°òæŞºÖY|’dQU÷Ä…e6ĞÉälY~Gî
+µ™³Œx©¶®×Úv>9bdåOÄÄØ¢fz ŠrQ¨I¿äÎp\íN&kP'›T–àşO­Í¾ÃîÚ‘‘="rÓë'ŞŠF%ƒ™”o®DFğİ…S¡ÂH±†
+€¬
+oÂ0(Ã]ãÅšà¾Xá£2j‹å nèëoÀ²e™zJ#ûZjÂ0³3ÇÖ°–dyğÖîÚÉâ_ry˜ìÃ]ZÅìÈm&ï¦Æ>-u0Pì¼Öi FiWEÄ¬áĞÃ¿ğÍğÿcGûgĞÙ=Pî` L¤§
+õ`~Ç4¨k“üõ¬¬!jW7H±öÚn!æà­İµ#DêTl‰8¯¶#¸EW*œ½Ùœ"°¹øä¦ ıŒpì3¨ËµÊ µ©s³UQ7µÌıPğAXÖÈ’„`@8/bpØÈE,‡b ÖÀw
+^Ï,µa–oí®¹ëEõØØJÜÔ¹ì«ÁWç™•|™áò×—‹$UNòô€y“PŒD\Ê˜üFkà£ÁKvÊJ’ßê¬¸¨P!ìêäÔ¥!WklÌ•ÆÁ¹YqnGğÖîÚ‘Û59€
+ıÄÅèæµQhŠœqµŸqª.;%(N¨ƒi.;‚ê–Ò´„“ô.š>z¶öïÊ‹”H.B)µ¥PåÒâ.e5¦N	b¨Áé!'‚^XŞ"¢voí®f¡@Ñé'8ƒÔœvÔ4Rádµ¬u±&ğmãU<\:+´á²Iˆ»XW>Õ›ÂéCgs<%B´×èœ³h'ĞÊBŠL=:YÃË÷)œ$“—hÉà­İµ#Ó1‡íU’“ ÔC;ÚP™vJøW^æm†â.šŠ„6ÛƒÒŠàBÑqkà®YJÀ=«S8Æúq…ôÆÒ+ç× R—¡T\ì8ÖP¹?ÖvàÁíèÒîÚ‘›T«õôJÃİ¯
+cGğ¹SæÄœ|Š$“0û=FN¦Pä=¢ì ù= º5pÜÁPxº&åÙGè„^£PÁ¥õ*4‰aêÒ[ jjjoJüyšÈ¥X¼µ;;"¦„r*¼’ »ÔË"²t:¬¤¨#Zà“gûàFUBÒ¥ë6ª*{/kò7-ä4z)Ü©Ì˜!è†G¹ÖÍ¯Ük8Ïò T#İ›5¼Ñz‰¸Ÿ+$,gÏ…İÙ‘Øl›OhZU}‡éª4ÇÓ† ÚZ*uÕÌ-¬ƒLÿBîTÎZGGòGıKÛí€Q–èOë–F%Ï®\ÚåéFkÓ,{İÕî²m}FAö‡÷È0T_ä”šfEWb¢1hı§Ñ-M_XÈoR$˜¯¶—4	­ìÿ£&¡|Ä*LKáuª‹R¥=­œˆèüZ³w+ÓòSš«¶]ú¶¹ªæƒTp®^(L_Í‡SÃ`QCÿ	,Ò_mEótA`ê]ìä—è;¹‘*k	Ô79LC†Ak¨Úä·("J\)YÂ[Éõ,İÓŒ0|`Ô%Ákqv$ãlHr¾±AşTÄµË›@d/ºùÒ“|ÛÁhU¼°±C«re5;f{U*xTæÈnCâ£\
+œˆšä²¥°m,M‰„V¼._úh@dÁ—vŒc	8{ìÄesıº¸Ÿ;â€ˆiìmıæuàfwÙv…¦¨Æ¦í6°ñŠ“İ‘w÷ÎQˆkÌ†—DtĞ1º*ı‰^k°ı5øw
+¿é‚[İt'•68ÎeKY"W“.A4”ÙmÛóm“¤úĞà­6W}‚7Z-JÀ´DÉ>¹~j2•Yví#TÉ¯çx·Xõ/yVjÈ\‡fÿğkõ¬è2à³Ú>¡É]nŠ¸GÉ²„ƒ"F²U\]ewÛSx'¼İgy@ò·Ê—àâ“RÁFöp5kü‹¥;_ÏG£>AZ_U8(²B™nµk’åä Šª‹5p™7¦ÖÂ%R³6Ü‰ÆóUcæLƒV$ë­“fÊ5_5Ó@y	I·ØÊ`A}IÚäğvŸåom­áxk}¬Q›e r–ÍßıE¨t.¹§RY:’Õ§:ÇŞ¥W XÔ6kàß©söJp¬Æ‹Ô|põS}‹Şb½ø«‡%
+éäF1¨Ö[›íã•óÎ«}–”©VYó œ*	ûTâ¬Q“Œ-­çŒA—é£›"Ê,²‰¥ù•=”@ûŠÓĞtv„Çøµö•×B-$j•S+Ãİù?Ê##x2–à˜ÕWĞ,N;v·wÂÛ}–T¬V·ò œ|,¿KÛSç²Ÿ*…ÔÜlSHf²³ÑŞkúMÍI~äİÎÊYóÍ¬<¸*¡ág(şÇ;•iç—xgKş*ÏÍ€ep¡ºN€^éí¼ójŸ‡®¬‰,ÚXÏš=¾œ‡¦ˆÑÅ4‘E÷”Z9#*Z\G0\jeÖÀ-H6ÁUQ÷ÔÖWZ<8JÓ ”-bÃgÛîÎ4ŸÇ;EÆ2ÇğÀ•½Şî3°V¾AS¡QVJLµ7º=ÑÏ®òFGzY% Ó#NÚt{®İÜ`?&CèiŠF
+ã;(•zÜ"D‹wë`Aÿ–¸ƒ4­Î‰“ÿ®à‰`‡¹ÖêòSFSD¹tÄm±Ôãvs‘Ü@ÚyçÕ>ãçZ%WlÈÈà?7kÎŸéŸìÎ€°–†^û®Ø´§[Æ	v€’¹j³^68ÀÏix¤æN)‹
+ ÎuGV Y”¿”‡R e#‘lK1Ò& 0ˆÅ!ùm?_éë€ìT™Zê`/.ò"A¢èp–¯–Çˆ‡÷¹üÊŞxËíí¢ø•¼‘ƒæÎDŒÁ7~w¢H[/‘¿ûH'_=eÂr.ŠÍ”ì¤‰­q#VÌ2á…¹gatïåóµÒŠu:a@T;ÑI2ÎJğÙŒ6ï¶IŠ…nöàíóµ’4æ?EDˆ$\í9‡T8©%“‚Ja	è#©í€Y+(Ä–¬ƒjÃµA…b NNH@8‘C¸’D¦ßQYY‹*%…²JÎjÏ{®¸òû3ÁUšSÆ>ßülwv”ÕyT9EMY±!°k¥¢àÉûQ*0å\4Ü%·é#¯‰w 12©d ®—
+¦,)å<ëtE0p ::—Ù:v:Ã<iX¦O;0à‚Ñc¦ÕÕ¶öf#“"‹ëôÓ)ã‰:°™šÀ=`#U(Ø&†Ì-+² jK&E„7‰Y`ôÇÜ$°êÊÀ<Kƒ;—±vãF¢F)'¨È4ÂäÍ<ÔÌË$¢f±%Z{³µ8c8IxãLó"³Xo)lò4Æ‘ƒIu@“6#8 < y$š6Ú¦Ÿ|KbÍ[úp¡“OÑL
+‚"%º¿)Ğ}ø;0ü§šÀ"QÊV¶€[{³‚%•(1*³±dÚy<@ìˆÖè°¾]2äo5¸àv•X ¤qPà¬ÈS•†yà]`d#lföçe<¡˜íÎÍxæ¿•ú(°†æ‰zÊW·ø
+{³JÂÕòÏ+®¸PŒ%ÜœàÈ‚‰)ÜFé¨}üT¬u?ÊPœÍël#JOr$°]—çD»4[•`%4D±pÀI@òw*–-[ ,—ù;ë¢22–Å{³‘ü&³©{ºË ,m´è3HáÜ‚q†4Ä5m/pÔó
+Û€^c¹¼ğ,­ÕFb#1\0Şr’yv!S£€\Ÿ÷Æ‚¼5’ı„c§·u]àÊ—uàÆŞlÄ9²Óh!ÖQœ.<Ä-Fn([L¸r&‚’Ú1*¨EÚ:kÃO«}”º84x²;oeŒs‘ñA…yunÙOÖ@ë‚QÙ/Ô]€¸ÍpŠdíGÔ†·v×h1%AÔù	ÏXÈm»ÑbÒkî±(‚	xêˆı<Ä uğ)òÜÇšàãbOHQ›ƒ®.ÊôQA§|tì`øÌÜBQå+kUR„fmCóG–oí®¡mÊå =MD^\9«…Wñ÷ˆ‚ ×3”.Tw'c
+íkíH×©Ùµk‚gÄ§ÕJº1¹%z~¨ãâ
+(ï[Bkğ¡ N	îvŒ#
+³*aoGğÖîÚ‘‹&åÉ×Oô4´#8Ïhæ
+§óÍ;}Ô_È¤²%«f©çPÜ¦òùÄ¬/¦?å%%óû,ÇWg=·9*¬„`Ş·RtÇ–‘¾RTkÔ¿BÁÊØĞùÛ¼µ»v„¼SZ}]‰´WÛ(?M.Hí£mè¨âu¨Éº¥PŒ¡Ç‡ª¡æ-]í>¤Œú"HiÕÓBÇğª®/zó¬A~xyP×aé‘5lÃô®ÄÜ…#d®Á[»kGªC’³l”a:'ÙkG«úIZ$
+à´–Ö„«i$ÇÂcPÉS|UiÉŸB©9ª¸¬qá'XkGÔ•Î<áš§3S?PW,Â®ĞY©OŞF°bqôo¸B´'ê<}jB;º´»vd´«‰]’“\t²ÑàD7I]¸z¤‘Üğå ZšB	7Íx¡n‡&°–Ïöªí­‰@=øß}„š\×l*ä¼±Pã¸•ÆÍì Ã.p!œÓà­İµ#©i$nöZCea˜Á]Q	ÂC_Z
+lNc8gÕ¼›YŠ	±a¡tñÎ\ÖÀŞØY¸IhTŒ”×óW4q_NªÇSä
+õ€©V­!FÅ¾íw7‚·#xkwv¤{É_Z$*Ú&„N‰`|4T4,&ãOëÍİPæf†ëGDs³jä=òEí~¯U+kÄ<°°&x3c#Ÿk…Y~SeÓM“œ:mwnW-×]í.ÛÆN‰µ†S¤hš[4BØÍ‰Ö›r±£6Şp	Ã³Ñín*&’İ­¤ü#ÚÊU¯ã÷[	OÇäÎG`T¢õxäÙ¥ÿV¸Â¶Ñ„­\jÔ&Y)›­ˆqó´ÙÕ“ßCCkÔ(.èõüEgZGˆhòkºä*X†jUØG‡¾ì§Ñ5vµƒ<-r“»lPÄ¦Œ€Ü†é¢[½ëuàfwµí+;lÜXM„ÊZÚáÜ¡ğRtò÷Ÿ‡æ
+ÄıH¡Äm#WÿPÜ**N€#°T¶me<«lìSÖcƒšïtÂêX¼ÜúÍ¶m£Ù]¶J2òM~pjS¢90Ñ;èCÉâS)P¹…Ox_8Š@Ó']¢n¡PMtMÏ/Õ ş§ÑYÈ(¦Ÿjnuâƒ./Ü¾Zï,qı‹[‚Rø)ŞHêo8®¦ïZİ‡«áL,í§Nd‹0¡Ô=¸rg"7T_2±^£‹Pˆ3gqhYCò`!®°Œ¥€•ä°Æc’Üìsd@ÙÂTûXC™Y‡	¦8š%äº³P	n`å F¯z'¼İgyÀ[[kxàÒúXãeêK	5L/Å˜sIZú%†Xå-ò¢NNq9´&kàßiÓVË7š	ÁÅÇîò#æ*f4¼QèPózûñò/^Ì;¯öY []ÉğV‡²föÍDŞƒIcqí>Šíîæ½Wu‘!´`)¿0_Ì&„kTkà8ãRùµJ>›é(°VÌšì¹,‘#Ç.»½^ò‘H9ô°wÂmâË>Ë—ªà­ÊceŠúZx8˜/{4Ì^D5WŒ7<`Ú˜códM~5p­\3…”[ª£Ø“µDÙZ8ò4yÈ¹Âi§*,¡æòËQ_ºKµ™w^íóğÀ•5ñÀ•õ±Æ@Ş¬ ı2Y‘[ÒdßªoÓ f•¤§f‚rQˆ€"ÔY+
+¢š5ğke)(¼T.¸DB­…;4¯ˆRd‰äØ;å˜İdu–³fËÁ_zÑ;í§İgy€úsÒ_T!\ªHÖx~q˜ÈîõEt 
+¡;×b’a=nwÓv€¶óYÖ|;Ï•¸Íü7¸4V
+hV—Ì.Ô­.q{%†²èŠpl;AòT³yçÕ>ãç5HŠªZáÄHewûñøpşL5SÄ´H´¦Ä6ƒ·ş…kñä/å%ÊÈv^£7×‰ªªİ¸ÕÚ<é›½À%LHoXLE”læ†¶å³Ñ›Œ[©À<›_RfN%d÷(T!zTİ±€¾i®`Œ†•nñÙ+X~Øo¹õåxÿO ¡S¡ˆ¨ÌqÁ<UŒá‰lÑHÄ‚=ûùé,CÌ’Ğ’#Ç$è+=7Â.Â‹)ã9(àíóµ’;aF×og»C†:¢¬½:½ÜÌ©Í"1Ç!¸ÓÆ J†ÒF*}
+MPeË	øbh£ónLT=Í•*ézŞè®±Ä€gwY•ş jˆ >×¦®'í›vÄ’ÖîìH‚˜(ÛV-$Œø´]¶-tc.Ø€Ã§áqíLàõ6*11$Ö¬%¥œg	x¦’ÎeÚ–¸Ê³B‚B:&<›ªfä­ÿ_ ­#£,|à¥cÆËxg‰ÆŞlDµÙÕŞüÀWµZÀFÀ$£ã-Øè'¿ØDÊkî)€bq4@·»ùÏâ·È¾NújaP“Å"RÁÚG5Ï
+
+ƒ öœÄÇxSĞ.Tò¤ègaˆÅRÛ‘€Í
+,‹-ÑÚ›è¯T®©ĞàĞF´~Ô¬"S°ò¡ôrèFCË_@7éé†J¸Ê,@Ò#}°’Âó2dÿQğ©„n@??@Ôæœ-€ËÉ	Çuiwí,·öf#ÆTnîd• Xm"f½–±Y'_°Xä1 E"tñÎš ¸åR¼d;ö×Ã‚EaX¬.iÁò¬¢'¯
+äX§šÿşpÔ(—‰¤cşs@K95†ÅàÖŞl$ÿÍo	?v¬Üú ç÷v>`a‹¨\¨üuj–#Öo%qJ³Ù;+ò¢Äp—8ÒÁ¦\).Y€¬pÅæœ£@¬^¦3ÉF<+Cô×`ëjµyMÿ
+nìÍF6£VqGMnâœ [˜z9İ|Â‡–’q©waSäaÒáçzIÎZ™ô±Y(IZÙ¬ªœH·€
+bÈbç•ãZ ,ŞN…EÕÊ#üÕŞld×9‰‹\kÙa¦kæ Jê×°¡ÜDHnÜCUˆ"Ïz¥I
+o …ƒ(+Õ#°#°/¥àƒ]¸¨ÿ²±¶²vÇæ„PÜ±í íˆ`˜Z¯OÏaC_snìÍFôS´%*9¾ ‹vNPPà™)<]AâŠºõô…âJp¡éQÒEY}1Õ/§®¹÷/Á	RŠP¶å£4^™Lƒ á†²*@Á±†ùA15ğ9†`yğÖîÚQı: qZŞŠRéiœdGp‡CL®}*5Kù×œ“8ˆ½fPó×# •æ¤X<ÿ;ykh„6c°••¢¤DP)G-J•¸¿*tkªeÖĞò˜Õ`„Ívoí®©?î»Fı„Êc|vG³UéáÚƒ5$Ïëúè°Ã÷B6†)V¦c¼í#o¾ª²nCCÄ@*‰IÆYCgá”|´™ŠÕ­NaN¨`’Z#­ wkc$ŒÎòà­İµ#jR£ì¾AIˆr½‹iS[%up£”ú]G¨#¡f@Õ{A@…:ƒbœ:Ö`î`ØVO[—d€r[¹PbELªÙ0Æ¬5|Q.Ï²†ê‰ºY¼µ»vd£¹T~"u(¶mGúx‰Zx~¯®†
+Ú†I„ÇFO›<EAÉ‚š$-¥ Òâ‡›¥lp¢×äáx:¿ ÔˆGİÎŠß‚.ìDoØt­Á\,‘X±k#Xîëv×fä§‘ šZ0q’Êº+ÅN„#)  ²Ä+ †®“ËZ›ƒ’«òTMuƒkÌÜİ¨ì…›&
+zšËyªÿ··”1¨ëî Êáî´kvD¶øbÖptê¬]Ú];Z8Õı‡Ğ.²ÚÕOå|6Š1GeÌ—¡fc*]¡ÜHBœ1]jD¹hbXgãZšµñkº¨@Ìè;èäs¾Ì}BÒP"ÑZk T—á\øDy  ;‚·vgGb¼úÒÏh´x×1"ĞœéÙıhs¤€2R¡¡«b-.”°Ü¡©}ËÈÀğR#r¿—Ää£Ï‰>´ (P"`Ÿ©KE,·0«\ñ)-\ÔGç'®ÓÂµı×·İ©ó6?1ÿT´¤ö•ş%t¥âÎ•UoÊ/úpº²‹l|`Â|©$ÿHwªÅTXe:Tª×¡%Súœ³§*ô_76ùØµ@‚‚c"â­ÅG@.LÄË¶ı²»l›>”_öåy	ïòŠ½™Ô$A¦ÿJm«ZaJíR×'8¹è•ÆúV©¨V(‹	;ÀøÅÿ«°éGÂ³æØ3‚ŒÑØ–H+¨ÄOı©ÑI,KÄÓÚF+s½îjwµm/dÅg;lûÊjv¨ç+òÉ+¥*² NÊùI›]‚#ú/à©R¿×´lj0Øañxr,aİÜØ`d$Ó¼;^nıfÛ`{û¼»l»´§ğŠCùVR¥•[K©¦J+ãÇÓ¦ô»™Hé½È|ª„[.¥à	Gö`[ñ^Oƒ­Œ¨äL`Ò”oò¿Q¤¢éKTìm¬·Ó{<$ô·‚Ivå‹àCÒÁWÙıˆÈ±“ÓÒĞ!Ïµˆp
+Oš »»*tĞºYß^³ ¢Y¨qUZPÄ'Y½¶p„µ6Ülœ&£T³ìàJ]9RÎÉJv¶‚,ûÇäÊt¼Én:AŠ\"T½î…_öYğÖÖ€{ì‹õ±† 
+d}xDB±Ä^#U<è#ÔdHa…^‰LÖÀ¿¥Rì‹ˆN å‚#ª†õ±$¡éè…‡^Ì;¯öYPäÏAÉğHÂ”|Õ…µöêÙŠmc8¸"'ä+2•MÌ.?æª2Û‹_¾J8ÖÀ½ÅÆáá¯ÉÚx†ÜA\Yû”ˆÁ%±€„e‹Õ£OmÄâ$TeÕğØS¾ÈûÈÍ!ìğvŸåK¹ÆğVŞ±FÕÁür…ëÕ$;1èô&øarCNBÅi~±<–+sáœ:o¦ÁIçj‘¬¶Lƒ[GQs5Ç9ntSßXb”o[¨°@ÆPô‚`¹ç­Q2Ó;í§İgyÀ[[kâ+ëY£»QÊÌ=21™%Ï½Óó	5C¨½”ˆ¬ùVR(N9$f	\¥3LI¼³e6k/t¹s©‰)Ë']tæöÓz1ï¼Úgy@õ!Ó[­sÈAPğÅúùÈÏ»)MB j‘ïz™É+IfD
+E9dZ(JNéY¡(óqk”qIz1¿uNNRò7'#8N\Çâ*B¨è<bu³2,ÂBéföÊEìÃ~_dlŞyµÏxàyY1jËq“Ë
+÷ÒIÀ—çÏÈ›ìÙ=ûÍUŠáCbóW¨ÒŸçÅãÃ—Ë
+ìÄä?/ƒM.¸¬`Áíz¦.+\	Q©$Zu3´ÍêÙ˜Ğ!ªL¶•B©NIÎ».ËXèØ1jŠ¬òPmv_U`š>Õ¤0l×u€iFN¥ŠÉê+{ã­(‰åçZ±t’$`üE<HX:	Ü<eBËnüõ~‚mô©¸áêœnÎ¢ÇM€·Ï×JB[Dd'yÔÿ7¤¹†9ÕL+ÁÛçk%7Æn@‡Ÿˆ¯–˜V"ó:ñœìT+]>¬$ğã]»Ğ½jäC­D½å¿-`%8…DY_Îƒ§T÷Å!@] ¸2ñl7ÜÑ4Á¤¼'?¸º.PT¹ØÕ#d“g?
+J “s„" 
+—9ˆŠå±¤µ;;ô*ÁÊı(µ&u2!_¬T/6ŸÜÆÀÄ)Æ* >‘èutKÀX£~İC!Uß7’ˆ¿qz~júT(?Õ8˜ )¹ÀÎ“	í±®+ëƒ¦,ÑÚ›¤ï!Ô0kâÈõ%–·]’BŞS0RqF@Âş¸Œ ?ñ˜Ÿİûblñ/ìL3¤$3ÏÛò@Hz¾@QGËÔŠZ”øšB™#g›6Cãï¬«Ÿ3Øe1¸µ7I%RxBú7^U(áÊ<¦|<%Ç¶“×6±ˆßvÜIS±#°ÆJyHÊ¢	0=«rÈ•Â“NÓT,]Fp¤H7åÊº¢/£–jd[{³Ùuş&]¨CÍ‹^Ç(Y]pø°º:exWŠ•? ‘…¢
+´ÉÀÀ‰¸ÃM8RÊ³´JW—öŒ[İAkšøŒr¤–.ê˜{¾Z`÷s9uUØì§]Ù›¤§#çjDš×ÊD«ØmÁæW
+”òÒ«@j+kÕÈ€F"˜½ºÂĞPÑ´ÈZ@e(¬ĞÏ³Vµäxrİ×¬e0ˆ˜ÉºÒÈËt•Wöf#i›T£[ >"z#ŠÀ&Q]©ôÀ©ˆuWÂûÂ! ñ%tĞüX@±Òô±#°!dD›…	™´n9%. Éö¨˜ŒQQ:È˜À&°2«ÖíWÊÅµ7ÑW2b®¤Ë¤¿nÿ¼@qw}.aLä®Dh¤qÀ‘Ìª@8$_ +“MÒÆ‚GÔë,Òò:D¢¥@»Kèó`[@¢%Y€aº±WëÒtøDÃnìÍFD¬“Õêä0b½‚÷ernƒ8¶(ç@9Ú˜ˆ}AìÈĞBw ¶.‘Ë«j‹€O½†(¸VÖpAÓˆBÑíRv@ó7r²Á‰B‚.–Œ…‰‚¼±»vDú*4z!?Áw|Œqí®q!U\ëC`Es]F~A=öX”+õƒå¢Êø€‹åYpû©Ø·2jĞŠáM
+ÈÕ¢64A89Š¬AˆĞ´põHH°<xkwí(}–u6?Y4B
+³ÁÇ¤'§Â­hRO18÷hŠãi.RGT‹#¬Sv…ç°nş -Ü¬«zÚÉÍØ/…ÙG¡šoRï@5LÊãW©”‰Šµ±Á[»kGLkxüDÕÚQkˆ ¡Fr3¸yn÷š¶1"oTQyã­“'Ã ûÑ§°nNCÁ•ÄW 8WÁe£q™ö*^ÚÆá+\†´\XfŞB[
+epT†Y¼µ»v¤CTe1¼Ÿ
+„MØ‘1YTÑ®Í§#PlTÁÅ5‚ƒÒi	“ œ«­ˆ5Æ¯òL³ìvkë¹-çiso)S¨¶.TZv^T¦µ†´j¤— ,¿¶»v¤^sg’Y
+àA;JO:¯Fi…c §?$£ÕîÈ	hşN"¶ê­™Ò&…üNkt8	ª¸±ÁZOë€‚
+U¥jĞuë‰% º]TdËYƒ2NÄsœ§É¥ˆ²£K»%OW^Ú‰ã ²#sçIM×L 	ï5cïõ*â¦PÑ¥ş•—ªXr3¸¨[9•j%!êiµlÍáB={íÓÊ»b¯pÁâ<³;´jõFk…6‘]Ù];"8lT^ÕÂd…Ÿ2N—«A)EC³B†ÉX¡D•2W(a“ßvd¾ÖpÖ?
+7çÂ*†ºÂ0 )%(ŸkÊsß;Î®¡¢¾çáh>;º´ûØ‘¨æ`ê+dK;¡ÊÚvùS>ˆz‚ÓV0XäJG©!…Š‚^òµwŠ¡¬IŒîæTµ¶òQ¿u»SÃèä@#¡Q³9hş
+‚—do‹á\¸BK³²<öµvgGNL=—¿ìÑWƒ®‰°Ã8 í±0r*%¨54‘Ó’°ØOàY„_}R“¿4"ß·-r»ir¼Nd)İÚ¨<×©®l0à“µbOÿH—/vnr’D±äı¶Ë¯v¯|é:´CìÇdŠä”6ÂóÎÅ{Áø˜n­K.ƒÉ²YûÈzy©öÿ¨7 @”20®"¸×x®
+9ä¾A	f§à %Ì„Å0{U‡Y mG{¸İ]¶-°¹¦ñƒ‡´×s\5¿€äÓ˜:’uÉeW§ØıK®_ôæĞrU2A'á¨Ğ~d•×a®c˜ÊÅğ©pÏ¡	a…¤K‰b]eBp±A¨RC*z¬H7içSÀds¼îjwµm/ôÍÏvØ¶ï6V³C¹RÃB'¶¿Üä*Šˆü8ÆaÍËNâû¾Üt)`+„sÍ°ÁµÖq•ˆ¤	m½üâ7Û7»Ë¶«?ğ¾D‡gˆúªú‹|i2tè]gBœ2½—\ÛJì4‚Fº”ë$îÛV le[°­ÀšBº¼.¹f±×)±¸DhÇ^ô£Lx´9ß6EH:â›Jû,Ê‘4ù¤:å¼OÍs]¡àÊÂÙJâIE 9—·å–4”["J<J H­sN‡xáz+—BÊŠø±vpÆ¤Ú²…ğã·Â…°198¡ù´xß¸ëDé2j?IŒ¼S<‘~XÉ;ƒ7û,ä­5< o­5¶Í0á\z+.ö*šø‹“‚j'HnèU#Àøwƒm“İ…ŸFp[|r¼¬Ç™å_cSÙ pdF6ÁîÖ‹y'¼Ùgy@•hE?ÀÛ&5*Ğj°Y™	©GX-Ê>æÚF\çÀ€Ÿe6kà~~!ËiKE±<ƒ0†µƒSWxÂ¿äE>,¹]°$aGSúH)¦>6ÁnQù¥YñNx»ÏòÀ¥¤æxr›.{Õ;ßÈÕ’Ïê
+\
+i¦Œğ0Áy æƒò—D¤ÿI.U"`§Å³¬g6u®ñ˜1¿œI»n†ÙKáC‰±d5ZÉ‹‹/÷yà²ğNûi÷YğÖÖ€·Ö³F9–äqGps&Û«ƒ—ŸÉ2‚}÷£8ãRÆ³æ[ÙON4mBp†Ò¬Õ“(ƒ{«“F2ip¡aA«ÇîÖ‹yçÕ>8ÈF²Ç²‘ø±†à"õ
+ODšíû8s«-ÛåŒ$‡àÀDQ Bm¢?i98N0…sŠQ­­:'=3{€S9²à2ÏµN¦clq…XäbGÔÈÍ´Ê>L"íĞTÈÜ;áí>ËVo­áxkıaxp‚…{iı'wb{¯.Û¶†@#á,_ÚÖS˜ˆ^„[ãÙVˆ™¦9p÷NÎÆĞ ³ èHÎ*rœ4/:\=½˜w²»ÙçáâÕ·£Iå9-A<àëMkÄªp¨›OÉOïEõùov1*ş¢‚&Â#i÷&±F8<øË=‹\¥~35…ó…óÄ£ AVWqÙA…@İ¨²PW'²%J	¢By@Ñ©w^í3ø¸è”İõÇ­¦ÿëOn<ıÃŸç¥%ƒØµ»¾»»‹ÕôÑæ‰]R£MßvÎ‰;q‹¦ÈÀ\t&CPvÓö\TjñÍ³UC-‘×íKOxÓ+**}ğ•/f¨B1€…ÄP¶&ìUwÂ5Ÿ[«§˜œ3¨ÔèÈŞ›Íuq¶¥
+«ãHÈ%íA~ÍWoŠTQfĞçzXc•­¤DÜ†E–’E[çio‡â¢Üpå—
+í¥7\©”ßœÃ’JâºVÈŒN»•Ãt
+œ¦Ş)ş7Z÷CêU]"ÀÇƒ3#÷Q¤„˜µ‰:©Ç<»D¨¨^C(!9Ş‡Í×ÑLA%˜Â%¹JAÔÉ26&}>íèòESìĞ«ù"æG±‘7*Îº¹æª5¼F"+°pÒÉ¾é‹’•‡<Äm5à )_œíŞ\L*YÃ›¼]’"jãNEÀ~¸Æÿc]oe·ÚÆqÂ.úü\€«dÖPîœŸå?‚Nrh¼¹zP3³S3­ÌsEN÷%$U˜¡¼Z-'çëù-!ñh#}_ÓRJ²[N¶Rg®ŠœˆˆáG•Ñò.¥²øDyˆ PÔ£ñmDz¸J+¹s3kG›¸×#Xê–Uùòî|>ò=ğ".çe±a	Ïø–IÎVôÇ³™{; y°=ZÒô„Í™k>ßò5)œãsJ¶,€æ0j¨lC“ô”‰v§Á#	w¶ƒ¾"½Èª±R˜×ò÷V1I9XLŞ}İ·c>ñÈu›—Ø;¤¬ƒ¸I^q/Å†ğõç&/P,¶öeö X~ØQ‚Cö'¿¢I>è|·<u {.#
+„èõåp¨0²/1):‘¿gEÃÉb„#9²­}yó”5ò.ûÔ€´µü&šä‰,¹97×=d^	¿{T ËOÙ¢MÁA¸È
+’Cm†‰ÒÌ½¾ƒd¤ÃÃL"Ï˜T +,»äÈ×ÿ‰¾?\õÇíbÙÓşáO)ú…ŞÊF5ëbw6Ş%‡$±$c„¯@ïĞ¤‡¥‡wT<È[¯‘>"ğ¤‡w§kĞêêSÜ=èáİrF{‹£|¡‡w§©–üYãÒ¾Ÿ®`‚›,‘ûİ&ULOZÜ³“^?Ù^ŸF\ªnÜcg˜Éár°H'´ü{şGå¨=cò ƒ‹'ßszÜ†·Ç84ßjŒã·€–İÌĞxÂÆ4ÏPBÒC]Şná.&˜’Ñ.æE’Ëvƒy5I[ùzP"À« Ú}ÜTO’hrCóxCs0
+¦ıcxdèÛ«óìI®5Öut¶$]‘Å¦Ó1PÑ_¡?EÌ™±.%[3@A[¾Í6ád*’_ ñ%“MHOuOzÈ{š"nükuEÃtŒrö}T†¨i¡3··TQÔ0 #ı¤·Ş¨‚«(R5‰¨”Ë½…>=„£Ş:\ÏÚ´d`8’&ŠKÂŒF.YK'<SÔg(Šé3$¬=tx›JŠÏêÆÊA†Úœ9_¥ïÔ_Å”ûµBY _ÃdòŞ³dµÌ“©kfÑ¤©"½OÜ0İu7*=òR§Ë_œİ8JK9Â_“[w7´O)]9 <°h´àú†¼Œ+a¾–7ÌjÆOeó}[«*jÔ$œÓ;W‚ôÆTµ;¿8Ö®:Ûy¸%éR&Ü]
+gSq¬T,J«Äiì021-#aõ–H'D‚™lÛs­éÉù_ÍÚ¾"p}‰Î·KÛU¥ƒE³?øUzæÛ©|X4d»ä!³ç›
+è¸x[Ï‚¨çUUE"=ßFêº–xCcœÈ_R—ë‹cÑhgİ‰UÉ¯+s”©¯ïNKÉ³!©ïÓnjºĞÛhs¨ïü/R¨.Çq˜–“E¡où¦ŞËáœº†7J'UúÑ'İ£C“‹,Ü8Uü‘nÒÅ·1.R ù|á¥"±NÓø7”Ã°Ô=Vø6YŸU¢u‡¾Ÿ«`¦A³iÑ*Ğkg20Ó‹pBgZ$ä–Cwb(3‡çÛïò›Ü’ö ¢ÔÛÛ»ŸS–åjçSß'jÜ7˜à8zÀ¨3Ë†zÌâÉûox=%D;påk)nm¸õ§Ÿ©•XÄ…‹q_qúÁìrMÌ§Ÿ¨>?„Ùuz\Š1	ïš;êº~[•(O •P¤f0Üè–2Ÿz"¦ÊŞºE5;‘ˆ¼˜TC³2Zµá!ái¹‹%«HhqRÉŸcQY…V2Úø9Sqk +°ÎN,Æ÷éQT¦|A«½ô`á1	Mj+Õ%k(Ğ£z#ˆD·Áª¢wtóT1åa<½; Ÿœj<r•¤ğÏd-²nãxŠëà_Í¦R€s ‰+jâO‰í§ë^¨@0a#FÔ
+ó;ûËÂr¦…?VÅa¤sí%}¼"–µ­V•¤èŒ,pàD»ò}1æ£
+}ğ}Õì<uÆ»–°¢+ò¿ZãzÈTŒ>ó¤¹í|ËoV“ê(» ×<XªÃ@Au¦b<O"|LÁĞÁ*µfø}4£$.?™zGšß)c,î§ux	h`íø&z˜ «â.à|[4K£C’ÏNÆà'ouo€‰ğ‚Ñ™cJ³¶Ë„TÖğoûÌŒØá;Æ$¡XßQ³~ª©q•<ÕãÈ1P…µCªØxW¨¿ØƒhŞ4T:'¡Mññ†Ì”ö®b›óÑ–„Uì"ãL£–H—Û1lÂÖÄïHXª$¤
+ùfÍškI^ 5#aÕ¹HMŠÔPİ3íñTıqö’ÊhÓ—-I3¨í¨3üOeÙ]|Ík3¿‰LG¥–”¦p!“¿l$º=ùãû6g¶‡#­°‚ŠÍ$¨û0w9é3Äî±RT­”%Òq‰3Lôª‘‹ìÖû1 «j;şÒ_ğæ©ª”üYÍ.„´wI0êB"´ló_á:§¬¬O†Öë^æİN¿^ÿûKÊ¼ë`¹¼äÌ»âd
+"†ögÒ¼«ìÏ(¬ÀçÉ†ÀœîÜ¿²1éğWè6ö’ï:¨d:ÍóLˆ÷Í{±T'E¨ÖVô¿ç¼µK¦Ê©İnRŠ mLí'W›û/ùV•¦hÅ·öä¸w‰HÓï˜qÉ)’{>ùkØ	Ô'Ë½#O÷‚Ò„ÇAs97pšN[ÈÓM¡Ú‚v§È%RI1ˆy× x M¬W]c!ûÃı(…Æ€^Ù÷ÓîÁÆre´Ënİ "ñ±ÜãÇş<¿ıø÷<şÅI‹¤X¤}’ØÚzü ¯Ô++ñ€Ù6•DBG5P©Ò<EÇË)Ü¸J÷Â&êc•¸L9ôš¡(Qù}ÓğÆ"3"½2AEÿz?¡bÀ®èSKğ¤J!E=Ë(ˆƒñZÅ›$/¿È–b£÷¹9àw|zR¤J«æzIG%~íÀËzñDÉZ“5‰½é
+³€è]H_³\ä²>{Äi­qIÄªœ1A¢…_,Õx›ˆûºôQ2˜¡½‡]7!»ST©K«eª»Óá¢‹7ó9ß%êÁJ“P™¦#uˆ½išÏdéæãÁy–ÖF¦†¬ v¦V	7Î×‚¨6ÜEˆVË‡Š¤‹ “*
+S0½BX„å²öm®İ¨b*#{Dè”+mÈİ©Fö˜sW2çul d­£ÊPHùóJ?= @¤¢ôÛi^/vÓ)³+ŒÕß$”ó`í­%vÆ\e$‘ğJ{L¶IÕßƒ
+¹4‚Rêåº½¯NÙWÁÅ¾ƒ&)]'–àt9qá ¼È•ZWx®½Ğz”Q‹VCaDÏ9ZÓ³Ô‚\½
+İ
+dHeQwÊ©>!êF`šÁü§[5VÚÕ¤“®ºŒ8Aß¤kñí¼Q ‰ñ¤ ®²ÄèB¥no†|>%Ç0Wœmçf[}?õ?#9tàüHâä1áx³I¬šLz?[Ö-›ÊbäLdgì°M IÊ.¯•5"@@Öß– 1³ˆZ¯	¸,‚-=Ÿ†’g¼‚Ë*zµ ­¤¡”U9]œ [	hcDŸPä_æ)Ñ	@>jËéhœ8]SÍgèäf»ÌÖYæ×bª«å	¢Ş¬@³j=sNÑÄHù™¶Hn’vI/B¡ïuT97Mdâ­‰c$¢O\{aG*Ên¯3Í#ÓÉ	‹û²-kÍ”B‰¦1qÍ‰»X”vĞ›Ü³³úÖs?î*ÜWôz“·ÆD²‚Âs²÷ñ Kê°ATÌjUâIÉZ£pÔ®şD€##klHpj×ÓÄe7êG	sNIDJ&+‹>Ù…ÇP€D{ª¿n¼|õ5¿~ºFÍŞ¬àº‘±Š¤¹U%wï´»‹ÁFjùù!Ém3fHÉChÇÜÊS›ğ€3ş2JÉp&G%š'—	¡&çõÒ’]-„’ˆ'ùVÍ0Eó+«Ş¬`¶ö½Ò<ÌOq6åØ… [%
+
+ä7µ×k¹½
+?İº¸3Éñ¼‘”+^ËóÿÀÚ4o–LíÚ·ƒSs±²˜/RDÇá[!ù=q>Wâ-qê\i#NB*¼e¼”úïÀ|]|ÌvúˆÜû¨0‚"òÆt,6alªuHñ±¤"ÎU1 ä?íU%ÈÛ'M	Š—Ô¥¨¤³•dìnêìígX:÷3õmÔÚÒİÏ*÷äëB\N:¬MiÉ£µ7’Öá—\³¶ø	yÉ•LHYm@6fªˆôóm³KÉš‘«¼ ª8µU kŒ]@2
+µñ¾–ıø*jR4¨SPqŠ}î})­HE÷ãDHïEL	J@Åvå>Ã;hsÎÜ¢Èjf§Ğ >™ØÓvgü(o……í4?Yï<ÀŸIéLõ“îQĞ6åUœàñcß~|ø<œ­a¡}ÑTLƒ"kE2w@fè†•?¥İâÆìÏcPYèA%RN%¢±0í™éˆò¡YæÉbÍ…Ùr3.4—÷m$–&aaV=ñH¥ÓQ<¤¤2•ï*ëâRÿä CBùõSªUMıpgt º £âo?ü´ç§¿ÿ?!J=
+endstream
+endobj
+
+58 0 obj
+  19768
+endobj
+
+59 0 obj
+  << /Type /XObject
+     /Length 60 0 R
+     /Group << /Type /Group
+               /S /Transparency
+            >>
+     /Subtype /Form
+     /Resources << /ColorSpace << /C1 38 0 R >> >>
+     /BBox [ 0.000000 0.000000 1080.000000 1080.000000 ]
+  >>
+stream
+q
+1.000000 0.000000 -0.000000 1.000000 0.000000 0.000000 cm
+0.000000 0.000000 0.000000 scn
+0.000000 1080.000000 m
+1080.000000 1080.000000 l
+1080.000000 0.000000 l
+0.000000 0.000000 l
+0.000000 1080.000000 l
+h
+f
+n
+Q
+
+endstream
+endobj
+
+60 0 obj
+  214
+endobj
+
+61 0 obj
+  << /XObject << /X1 57 0 R >>
+     /ExtGState << /E1 << /SMask << /Type /Mask
+                                    /G 59 0 R
+                                    /S /Alpha
+                                 >>
+                          /Type /ExtGState
+                       >> >>
+     /ColorSpace << /C1 38 0 R >>
+  >>
+endobj
+
+62 0 obj
+  << /Length 63 0 R >>
+stream
+/C1 CS
+/C1 cs
+/Artifact BMC
+q
+/E1 gs
+/X1 Do
+Q
+EMC
+
+endstream
+endobj
+
+63 0 obj
+  50
+endobj
+
+64 0 obj
+  << /Kids [ 65 0 R ]
+     /Count 1
+     /Type /Pages
+  >>
+endobj
+
+65 0 obj
+  << /Annots []
+     /Parent 64 0 R
+     /Resources 61 0 R
+     /MediaBox [ 0.000000 0.000000 1080.000000 1080.000000 ]
+     /Type /Page
+     /Tabs /S
+     /StructParents 0
+     /Contents 62 0 R
+  >>
+endobj
+
+66 0 obj
+  << /P 67 0 R
+     /S /Part
+     /Pg 65 0 R
+     /Type /StructElem
+  >>
+endobj
+
+67 0 obj
+  << /K [ 66 0 R ]
+     /P 68 0 R
+     /S /Document
+     /Type /StructElem
+  >>
+endobj
+
+68 0 obj
+  << /ParentTreeNextKey 1
+     /ParentTree 3 0 R
+     /K [ 67 0 R ]
+     /Type /StructTreeRoot
+  >>
+endobj
+
+69 0 obj
+  << /MarkInfo << /Marked true >>
+     /Metadata 1 0 R
+     /ViewerPreferences << /DisplayDocTitle true >>
+     /StructTreeRoot 68 0 R
+     /Lang (en)
+     /Pages 64 0 R
+     /Type /Catalog
+  >>
+endobj
+
+70 0 obj
+  << /ModDate (D\07220261214175123Z)
+     /Producer (Figma)
+     /CreationDate (D\07220261214175123Z)
+     /Creator (Figma)
+     /Title (Gradening)
+  >>
+endobj
+
+xref
+0 71
+0000000000 65535 f
+0000000015 00000 n
+0000001118 00000 n
+0000001141 00000 n
+0000001229 00000 n
+0000001526 00000 n
+0000001548 00000 n
+0000003015 00000 n
+0000003037 00000 n
+0000003334 00000 n
+0000003356 00000 n
+0000004699 00000 n
+0000004722 00000 n
+0000005021 00000 n
+0000005044 00000 n
+0000006402 00000 n
+0000006425 00000 n
+0000006724 00000 n
+0000006747 00000 n
+0000008353 00000 n
+0000008376 00000 n
+0000008675 00000 n
+0000008698 00000 n
+0000010329 00000 n
+0000010352 00000 n
+0000010651 00000 n
+0000010674 00000 n
+0000012278 00000 n
+0000012301 00000 n
+0000012600 00000 n
+0000012623 00000 n
+0000014575 00000 n
+0000014598 00000 n
+0000014897 00000 n
+0000014920 00000 n
+0000016581 00000 n
+0000016604 00000 n
+0000019321 00000 n
+0000019345 00000 n
+0000019385 00000 n
+0000019907 00000 n
+0000019930 00000 n
+0000020452 00000 n
+0000020475 00000 n
+0000020997 00000 n
+0000021020 00000 n
+0000021542 00000 n
+0000021565 00000 n
+0000022087 00000 n
+0000022110 00000 n
+0000022635 00000 n
+0000022658 00000 n
+0000023180 00000 n
+0000023203 00000 n
+0000023725 00000 n
+0000023748 00000 n
+0000024270 00000 n
+0000024293 00000 n
+0000053955 00000 n
+0000053980 00000 n
+0000054477 00000 n
+0000054500 00000 n
+0000054835 00000 n
+0000054943 00000 n
+0000054965 00000 n
+0000055041 00000 n
+0000055258 00000 n
+0000055348 00000 n
+0000055445 00000 n
+0000055562 00000 n
+0000055774 00000 n
+trailer
+<< /Info 70 0 R
+   /ID [ (3015\072212) (3015\072212) ]
+   /Root 69 0 R
+   /Size 71
+>>
+startxref
+55944
+%%EOF

@@ -11,20 +11,18 @@ nonisolated enum ActivityColor: String, CaseIterable, Identifiable, Codable, Has
     case blue
     case purple
     case cyan
-    case teal
     case pink
-    case indigo
-
+    case gray
+    
     var id: Self { self }
-
+    
     var color: Color {
         switch self {
-        case .blue: .blue
-        case .purple: .purple
-        case .cyan: .cyan
-        case .teal: .teal
-        case .pink: .pink
-        case .indigo: .indigo
+        case .blue: Color(red: 67 / 255, green: 148 / 255, blue: 211 / 255)
+        case .purple: Color(red: 201 / 255, green: 174 / 255, blue: 252 / 255)
+        case .cyan: Color(red: 59 / 255, green: 181 / 255, blue: 250 / 255)
+        case .pink: Color(red: 253 / 255, green: 167 / 255, blue: 164 / 255)
+        case .gray: Color(red: 94 / 255, green: 134 / 255, blue: 164 / 255)
         }
     }
 }

@@ -8,16 +8,8 @@
 import SwiftUI
 
 struct DailyBackgroundModifier: ViewModifier {
-    private var colors: [Color] {
-        [
-            Color(
-                red: 201 / 255,
-                green: 174 / 255,
-                blue: 252 / 255
-            ),
-            Color(.white)
-        ]
-    }
+    
+    let color: ActivityColor
     
     func body(content: Content) -> some View {
         content
@@ -25,19 +17,28 @@ struct DailyBackgroundModifier: ViewModifier {
                 maxWidth: .infinity,
                 maxHeight: .infinity
             )
-            .background(
+            .background {
+                gradient
+            }
+    }
+    
+    private var gradient: some View {
+        color.color
+            .overlay {
                 LinearGradient(
-                    colors: colors,
+                    colors: [.clear, .white],
                     startPoint: .top,
                     endPoint: .bottom
                 )
-            )
+            }
+            .ignoresSafeArea()
+            .animation(.easeInOut(duration: 0.4), value: color)
     }
 }
 
 extension View {
-    func dailyBackground() -> some View {
-        modifier(DailyBackgroundModifier())
+    func dailyBackground(_ color: ActivityColor = .purple) -> some View {
+        modifier(DailyBackgroundModifier(color: color))
     }
 }
 

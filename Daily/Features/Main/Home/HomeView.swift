@@ -11,15 +11,52 @@ struct HomeView: View {
     
     @State private var selectedDate: Date = .now
     
+    @State private var completions: [Date: Set<Activity.ID>] = [:]
+    
+    private let activities = Activity.defaults
+    
+    private var selectedDay: Date {
+        Calendar.current.startOfDay(for: selectedDate)
+    }
+    
+    private var completedIDs: Set<Activity.ID> {
+        completions[selectedDay, default: []]
+    }
+    
+    private var doneCount: Int {
+        activities.count { completedIDs.contains($0.id) }
+    }
+    
+    private var queue: [Activity] {
+        let pending = activities.filter { !completedIDs.contains($0.id) }
+        return pending.isEmpty ? Array(activities.suffix(1)) : pending
+    }
+    
+    private var frontColor: ActivityColor {
+        queue.first?.color ?? .purple
+    }
+    
     var body: some View {
         NavigationStack {
             VStack {
                 header
                 DayStripView(selection: $selectedDate)
-                ScrollView {}
+                ScrollView {
+                    VStack {
+                        TaskDeck(
+                            activities: queue,
+                            completedIDs: completedIDs,
+                            onComplete: complete
+                        )
+                        progressLine
+                    }
+                }
+                .scrollIndicators(.hidden)
+                .sensoryFeedback(.success, trigger: completions)
+                
             }
             .padding(.horizontal)
-            .dailyBackground()
+            .dailyBackground(frontColor)
         }
     }
     
@@ -39,7 +76,7 @@ struct HomeView: View {
     }
     
     private var todayButton: some View {
-        Button("today") {
+        Button("Today") {
             withAnimation(.snappy) {
                 selectedDate = .now
             }
@@ -48,6 +85,18 @@ struct HomeView: View {
         .font(.headline)
         .frame(minWidth: 44, minHeight: 44)
         .contentShape(.rect)
+    }
+    
+    private var progressLine: some View {
+        Text("\(doneCount) done today, \(activities.count - doneCount) yet to complete")
+            .font(.subheadline)
+            .foregroundStyle(.secondary)
+    }
+    
+    private func complete(_ activity: Activity) {
+        withAnimation(.snappy) {
+            completions[selectedDay, default: []].formUnion([activity.id])
+        }
     }
 }
 

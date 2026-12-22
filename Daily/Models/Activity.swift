@@ -7,16 +7,20 @@
 
 import SwiftUI
 
-nonisolated struct Activity: Identifiable, Codable, Hashable {
+struct Activity: Identifiable, Codable, Hashable {
     var id = UUID()
     var title: String
     var benefit: String
-    var goal: Double
+    var goal: Int
     var unit: ActivityUnit
     var completionMessage: String
     var color: ActivityColor
     var illustration: ActivityIllustration
 
+    var goalResource: LocalizedStringResource {
+        "\(goal) \(unit.title)"
+    }
+    
     var backgroundColor: Color {
         color.color
     }

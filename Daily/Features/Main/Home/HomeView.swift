@@ -10,8 +10,7 @@ import SwiftUI
 struct HomeView: View {
     
     @State private var selectedDate: Date = .now
-    
-    @State private var completions: [Date: Set<Activity.ID>] = [:]
+    @State private var completions: [Date: [Activity.ID: Date]] = [:]
     
     private let activities = Activity.defaults
     
@@ -20,7 +19,7 @@ struct HomeView: View {
     }
     
     private var completedIDs: Set<Activity.ID> {
-        completions[selectedDay, default: []]
+        Set(completions[selectedDay, default: [:]].keys)
     }
     
     private var doneCount: Int {
@@ -36,24 +35,22 @@ struct HomeView: View {
         queue.first?.color ?? .purple
     }
     
+    private var daySummary: ProgressSummary {
+        ProgressSummary(
+            title: "Daily goal",
+            value: doneCount,
+            goal: activities.count,
+            unit: "tasks",
+            updatedAt: completions[selectedDay]?.values.max()
+        )
+    }
+    
     var body: some View {
         NavigationStack {
             VStack {
                 header
                 DayStripView(selection: $selectedDate)
-                ScrollView {
-                    VStack {
-                        TaskDeck(
-                            activities: queue,
-                            completedIDs: completedIDs,
-                            onComplete: complete
-                        )
-                        progressLine
-                    }
-                }
-                .scrollIndicators(.hidden)
-                .sensoryFeedback(.success, trigger: completions)
-                
+                content
             }
             .padding(.horizontal)
             .dailyBackground(frontColor)
@@ -87,6 +84,22 @@ struct HomeView: View {
         .contentShape(.rect)
     }
     
+    private var content: some View {
+        ScrollView {
+            VStack {
+                TaskDeck(
+                    activities: queue,
+                    completedIDs: completedIDs,
+                    onComplete: complete
+                )
+                progressLine
+                ProgressSection(summary: daySummary)
+            }
+        }
+        .scrollIndicators(.hidden)
+        .sensoryFeedback(.success, trigger: completions)
+    }
+    
     private var progressLine: some View {
         Text("\(doneCount) done today, \(activities.count - doneCount) yet to complete")
             .font(.subheadline)
@@ -95,7 +108,7 @@ struct HomeView: View {
     
     private func complete(_ activity: Activity) {
         withAnimation(.snappy) {
-            completions[selectedDay, default: []].formUnion([activity.id])
+            completions[selectedDay, default: [:]][activity.id] = .now
         }
     }
 }

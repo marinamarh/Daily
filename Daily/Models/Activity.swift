@@ -13,7 +13,6 @@ struct Activity: Identifiable, Codable, Hashable {
     var benefit: String
     var goal: Int
     var unit: ActivityUnit
-    var completionMessage: String
     var color: ActivityColor
     var illustration: ActivityIllustration
 

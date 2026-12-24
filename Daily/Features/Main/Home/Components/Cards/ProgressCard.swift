@@ -35,7 +35,10 @@ struct ProgressCard: View {
             footer
         }
         .padding()
-        .background(.fill.quaternary, in: .rect(cornerRadius: 24))
+        .background(
+            RoundedRectangle(cornerRadius: 24)
+                .fill(.thickMaterial)
+        )
     }
     
     private var header: some View {

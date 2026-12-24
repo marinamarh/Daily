@@ -15,7 +15,11 @@ struct HomeView: View {
     private let activities = Activity.defaults
     
     private var selectedDay: Date {
-        Calendar.current.startOfDay(for: selectedDate)
+        selectedDate.startOfDay
+    }
+    
+    private var dayState: DayState {
+        DayState(date: selectedDay)
     }
     
     private var completedIDs: Set<Activity.ID> {
@@ -26,13 +30,29 @@ struct HomeView: View {
         activities.count { completedIDs.contains($0.id) }
     }
     
-    private var queue: [Activity] {
+    private var todayActivities: [Activity] {
         let pending = activities.filter { !completedIDs.contains($0.id) }
         return pending.isEmpty ? Array(activities.suffix(1)) : pending
     }
     
+    private var pastActivities: [Activity] {
+        let completed = activities.filter { completedIDs.contains($0.id) }
+        return completed.isEmpty ? activities : completed
+    }
+    
+    private var deckActivities: [Activity] {
+        switch dayState {
+        case .past:
+            pastActivities
+        case .today:
+            todayActivities
+        case .future:
+            activities
+        }
+    }
+    
     private var frontColor: ActivityColor {
-        queue.first?.color ?? .purple
+        deckActivities.first?.color ?? .purple
     }
     
     private var daySummary: ProgressSummary {
@@ -73,24 +93,25 @@ struct HomeView: View {
     }
     
     private var todayButton: some View {
-        Button("Today") {
+        Button {
             withAnimation(.snappy) {
                 selectedDate = .now
             }
+        } label: {
+            Text("Today")
+                .font(.headline)
         }
         .buttonStyle(.plain)
-        .font(.headline)
-        .frame(minWidth: 44, minHeight: 44)
-        .contentShape(.rect)
     }
     
     private var content: some View {
         ScrollView {
             VStack {
                 TaskDeck(
-                    activities: queue,
+                    activities: deckActivities,
                     completedIDs: completedIDs,
-                    onComplete: complete
+                    onComplete: complete,
+                    dayState: dayState
                 )
                 progressLine
                 ProgressSection(summary: daySummary)
@@ -101,12 +122,22 @@ struct HomeView: View {
     }
     
     private var progressLine: some View {
-        Text("\(doneCount) done today, \(activities.count - doneCount) yet to complete")
-            .font(.subheadline)
-            .foregroundStyle(.secondary)
+        Group {
+            switch dayState {
+            case .past:
+                Text("\(doneCount) of \(activities.count) completed")
+            case .today:
+                Text("\(doneCount) done today, \(activities.count - doneCount) yet to complete")
+            case .future:
+                Text("\(activities.count) tasks planned")
+            }
+        }
+        .font(.subheadline)
+        .foregroundStyle(.secondary)
     }
     
     private func complete(_ activity: Activity) {
+        guard dayState == .today else { return }
         withAnimation(.snappy) {
             completions[selectedDay, default: [:]][activity.id] = .now
         }

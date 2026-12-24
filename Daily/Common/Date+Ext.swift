@@ -9,20 +9,24 @@ import Foundation
 
 extension Date {
     
+    var startOfDay: Date {
+        Calendar.current.startOfDay(for: self)
+    }
+    
     var isToday: Bool {
         Calendar.current.isDateInToday(self)
     }
     
     var isTheSameHour: Bool {
-        Calendar.current.compare(self, to: Date(), toGranularity: .hour) == .orderedSame
+        Calendar.current.compare(self, to: .now, toGranularity: .hour) == .orderedSame
     }
     
     var isPast: Bool {
-        Calendar.current.compare(self, to: Date(), toGranularity: .hour) == .orderedAscending
+        Calendar.current.compare(self, to: .now, toGranularity: .day) == .orderedAscending
     }
     
     var isFuture: Bool {
-        Calendar.current.compare(self, to: Date(), toGranularity: .hour) == .orderedDescending
+        Calendar.current.compare(self, to: .now, toGranularity: .day) == .orderedDescending
     }
     
     func adding(days: Int) -> Date {

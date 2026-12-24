@@ -13,6 +13,12 @@ struct TaskCard: View {
     let isDone: Bool
     let onComplete: () -> Void
     
+    var dayState: DayState = .today
+    
+    private var isPreview: Bool {
+        dayState == .future || (dayState == .past && !isDone)
+    }
+    
     var body: some View {
         VStack {
             Spacer()
@@ -36,19 +42,20 @@ struct TaskCard: View {
                     Text(activity.benefit)
                         .font(.subheadline)
                 }
+                .foregroundStyle(isPreview ? .secondary : .primary)
                 Spacer()
                 goalBadge
             }
-            .padding(8)
+            .padding(4)
             
             footer
         }
         .padding()
         .background(
             RoundedRectangle(cornerRadius: 32)
-                .fill(.background.opacity(0.9))
+                .fill(.thickMaterial)
         )
-        .padding()
+        .padding(8)
     }
     
     private var goalBadge: some View {
@@ -64,25 +71,34 @@ struct TaskCard: View {
             activity.color.color,
             in: .rect(cornerRadius: 8)
         )
+        .opacity(isPreview ? 0.7 : 1)
     }
     
     private var footer: some View {
         Group {
             if isDone {
-                Text(activity.completionMessage)
-                    .font(.headline)
-                    .foregroundStyle(.green)
+                doneLabel
+            } else if dayState == .today {
+                PrimaryButton(title: "Tap when you're done", action: onComplete)
             } else {
                 PrimaryButton(title: "Tap when you're done", action: onComplete)
+                    .disabled(true)
             }
         }
         .frame(minHeight: 50)
+    }
+    
+    private var doneLabel: some View {
+        Label("Done! Keep going.", systemImage: "checkmark.circle.fill")
+            .font(.headline)
+            .foregroundStyle(.green)
     }
     
     private var illustration: some View {
         Image(activity.illustration.rawValue)
             .resizable()
             .scaledToFill()
+            .saturation(isPreview ? 0.55 : 1)
             .accessibilityHidden(true)
     }
 }

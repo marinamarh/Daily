@@ -26,7 +26,7 @@ struct DailyBackgroundModifier: ViewModifier {
         color.color
             .overlay {
                 LinearGradient(
-                    colors: [.clear, .white],
+                    colors: [.clear, Color(.systemBackground)],
                     startPoint: .top,
                     endPoint: .bottom
                 )

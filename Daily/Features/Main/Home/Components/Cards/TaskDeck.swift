@@ -22,6 +22,8 @@ struct TaskDeck: View {
     
     private let peek: CGFloat = 14
     
+    var dayState: DayState = .today
+    
     var body: some View {
         ZStack {
             ForEach(Array(activities.prefix(3).enumerated()), id: \.element.id) { depth, activity in
@@ -35,7 +37,8 @@ struct TaskDeck: View {
         TaskCard(
             activity: activity,
             isDone: completedIDs.contains(activity.id),
-            onComplete: { onComplete(activity) }
+            onComplete: { onComplete(activity) },
+            dayState: dayState
         )
         .scaleEffect(1 - CGFloat(depth) * 0.05, anchor: .top)
         .offset(y: -CGFloat(depth) * peek)

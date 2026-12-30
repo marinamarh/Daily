@@ -6,14 +6,14 @@
 //
 
 import SwiftUI
+import SwiftData
 
 struct HomeView: View {
     
+    @Environment(TaskStore.self) private var taskStore
+    
     @State private var selectedDate: Date = .now
-    @State private var completions: [Date: [Activity.ID: Date]] = [:]
-    
-    private let activities = Activity.defaults
-    
+
     private var selectedDay: Date {
         selectedDate.startOfDay
     }
@@ -22,23 +22,27 @@ struct HomeView: View {
         DayState(date: selectedDay)
     }
     
+    private var activities: [Activity] {
+        taskStore.records(for: selectedDay).map(\.activity)
+    }
+    
     private var completedIDs: Set<Activity.ID> {
-        Set(completions[selectedDay, default: [:]].keys)
+        taskStore.completedIDs(for: selectedDay)
     }
     
     private var doneCount: Int {
-        activities.count { completedIDs.contains($0.id) }
-    }
+            completedIDs.count
+        }
     
     private var todayActivities: [Activity] {
-        let pending = activities.filter { !completedIDs.contains($0.id) }
-        return pending.isEmpty ? Array(activities.suffix(1)) : pending
-    }
-    
-    private var pastActivities: [Activity] {
-        let completed = activities.filter { completedIDs.contains($0.id) }
-        return completed.isEmpty ? activities : completed
-    }
+            let pending = activities.filter { !completedIDs.contains($0.id) }
+            return pending.isEmpty ? Array(activities.suffix(1)) : pending
+        }
+
+        private var pastActivities: [Activity] {
+            let completed = activities.filter { completedIDs.contains($0.id) }
+            return completed.isEmpty ? activities : completed
+        }
     
     private var deckActivities: [Activity] {
         switch dayState {
@@ -56,13 +60,7 @@ struct HomeView: View {
     }
     
     private var daySummary: ProgressSummary {
-        ProgressSummary(
-            title: "Daily goal",
-            value: doneCount,
-            goal: activities.count,
-            unit: "tasks",
-            updatedAt: completions[selectedDay]?.values.max()
-        )
+        taskStore.summary(for: selectedDay)
     }
     
     var body: some View {
@@ -118,7 +116,7 @@ struct HomeView: View {
             }
         }
         .scrollIndicators(.hidden)
-        .sensoryFeedback(.success, trigger: completions)
+        .sensoryFeedback(.success, trigger: doneCount)
     }
     
     private var progressLine: some View {
@@ -137,13 +135,18 @@ struct HomeView: View {
     }
     
     private func complete(_ activity: Activity) {
-        guard dayState == .today else { return }
         withAnimation(.snappy) {
-            completions[selectedDay, default: [:]][activity.id] = .now
+            taskStore.complete(activity, on: selectedDay)
         }
     }
 }
 
 #Preview {
+    let container = try! ModelContainer(
+        for: TaskRecord.self,
+        configurations: ModelConfiguration(isStoredInMemoryOnly: true)
+    )
     HomeView()
+        .environment(TaskStore(modelContext: container.mainContext))
+        .modelContainer(container)
 }

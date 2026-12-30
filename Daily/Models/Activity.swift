@@ -7,8 +7,8 @@
 
 import SwiftUI
 
-struct Activity: Identifiable, Codable, Hashable {
-    var id = UUID()
+nonisolated struct Activity: Identifiable, Codable, Hashable {
+    var id: UUID
     var title: String
     var benefit: String
     var goal: Int
